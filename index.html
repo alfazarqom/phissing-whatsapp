@@ -132,6 +132,17 @@
     .map-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; color: var(--primary); font-size: 12px; font-weight: 700; text-decoration: none; }
     .map-link svg { width: 15px; height: 15px; }
     footer { flex: 0 0 auto; width: min(100% - 40px,460px); margin: 0 auto; padding: 9px 0 max(10px, env(safe-area-inset-bottom)); color: #9a9aa0; font-size: 9px; line-height: 1.4; text-align: center; }
+    .bottom-action { width: 100%; padding: 10px 20px max(12px, env(safe-area-inset-bottom)); background: rgba(255,255,255,.94); border-top: 1px solid var(--border); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+    .bottom-action button { display:block; width:min(100%,460px); min-height:48px; margin:0 auto; border:0; border-radius:14px; background:var(--primary); color:#fff; font-size:15px; font-weight:750; }
+    .register-card { max-width:520px; margin:0 auto; padding:23px; background:var(--surface); border:1px solid var(--border); border-radius:22px; box-shadow:var(--shadow); }
+    .register-card h1 { font-size:27px; }
+    .register-intro { margin:10px 0 20px; color:var(--muted); font-size:13px; line-height:1.55; }
+    .register-job { margin-bottom:19px; padding:12px; border-radius:12px; background:var(--primary-soft); color:#426080; font-size:12px; line-height:1.5; }
+    .form-field { display:block; margin:13px 0; }
+    .form-field span { display:block; margin-bottom:7px; color:#55555c; font-size:12px; font-weight:700; }
+    .form-field input { width:100%; min-height:46px; padding:0 13px; border:1px solid var(--border); border-radius:12px; outline:none; background:#fff; color:var(--text); font-size:14px; }
+    .form-field input:focus { border-color:#80baff; box-shadow:0 0 0 4px rgba(0,122,255,.09); }
+    .form-message { min-height:18px; color:var(--danger); font-size:12px; line-height:1.5; }
     .hidden { display: none !important; }
     .spin { animation: spin .9s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -220,10 +231,25 @@
       <div class="container hidden" id="detailPage">
         <article class="detail" id="detailContent"></article>
       </div>
+      <div class="container hidden" id="registerPage">
+        <section class="register-card">
+          <button type="button" class="back-button" id="registerBackButton">${svg("back")}Back to job details</button>
+          <h1>Create your account</h1>
+          <p class="register-intro">Create an account to continue with your job application.</p>
+          <div class="register-job" id="registerJobSummary"></div>
+          <form id="registerForm" novalidate>
+            <label class="form-field"><span>Full Name</span><input id="registerName" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your full name"></label>
+            <label class="form-field"><span>Email Address</span><input id="registerEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+            <label class="form-field"><span>Password</span><input id="registerPassword" name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters"></label>
+            <label class="form-field"><span>Confirm Password</span><input id="registerConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Re-enter your password"></label>
+            <p class="form-message" id="registerMessage" role="alert" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
     </main>
-
-    <footer>
-      Job information is provided for general reference. Salary, job requirements, work-pass eligibility, and sponsorship must be confirmed directly with the employer and relevant Singapore authorities.
+    <footer id="appFooter">
+      <div id="legalFooter">Job information is provided for general reference. Salary, job requirements, work-pass eligibility, and sponsorship must be confirmed directly with the employer and relevant Singapore authorities.</div>
+      <div class="bottom-action hidden" id="bottomAction"><button type="button" id="bottomActionButton">Apply</button></div>
     </footer>
   </div>
 
@@ -240,7 +266,8 @@
       loading: false,
       lastUpdated: null,
       loadError: null,
-      skippedCount: 0
+      skippedCount: 0,
+      selectedJobId: null
     };
 
     const $ = (selector) => document.querySelector(selector);
@@ -478,6 +505,7 @@
       const salaryNote = salary && job.salary.negotiable !== null && job.salary.negotiable !== undefined ?
         '<div class="notice blue">Negotiable: ' + (job.salary.negotiable === true ? "Yes" : job.salary.negotiable === false ? "No" : "Not specified") + '</div>' : "";
 
+      state.selectedJobId = job.id;
       $("#detailContent").innerHTML =
         '<button type="button" class="back-button" id="backButton">' + svg("back") + 'Back to jobs</button>' +
         '<header class="detail-hero">' +
@@ -499,7 +527,11 @@
         (auth ? detailSection("Work authorization", authBody) : '') +
         detailSection("Location", locationBody);
       $("#mainPage").classList.add("hidden");
+      $("#registerPage").classList.add("hidden");
       $("#detailPage").classList.remove("hidden");
+      $("#legalFooter").classList.add("hidden");
+      $("#bottomAction").classList.remove("hidden");
+      $("#bottomActionButton").textContent = "Apply";
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function openJob(id, push = true) {
@@ -509,6 +541,7 @@
         return;
       }
       if (push) history.pushState({ jobId: id }, "", "#job/" + encodeURIComponent(id));
+      state.selectedJobId = id;
       renderDetail(job);
     }
     function renderNotFound() {
@@ -517,15 +550,41 @@
       $("#detailContent").innerHTML = '<div class="state"><div class="state-icon">' + svg("alert") + '</div><h2>Job not found</h2><p>This job ID is not available in the current data source.</p><button class="primary-button" id="backButton" type="button">Back to jobs</button></div>';
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
+    function renderRegister() {
+      const job = state.jobs.find(item => item.id === state.selectedJobId);
+      if (!job) { showMain(); return; }
+      $("#mainPage").classList.add("hidden");
+      $("#detailPage").classList.add("hidden");
+      $("#registerPage").classList.remove("hidden");
+      $("#registerJobSummary").textContent = "Applying for " + clean(job.title) + " at " + (clean(job.company) || "Company not provided") + " · " + job.id;
+      $("#legalFooter").classList.add("hidden");
+      $("#bottomAction").classList.remove("hidden");
+      $("#bottomActionButton").textContent = "Create Account";
+      $("#registerMessage").textContent = "";
+      $("main").scrollTo({ top: 0, behavior: "instant" });
+    }
+    function showRegister(push = true) {
+      if (!state.selectedJobId) return;
+      if (push) history.pushState({ page: "register", jobId: state.selectedJobId }, "", "#register");
+      renderRegister();
+    }
     function showMain(push = false) {
       if (push) history.pushState({}, "", location.pathname + location.search);
       $("#detailPage").classList.add("hidden");
+      $("#registerPage").classList.add("hidden");
+      $("#bottomAction").classList.add("hidden");
+      $("#legalFooter").classList.remove("hidden");
       $("#mainPage").classList.remove("hidden");
       renderResults();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function routeFromHash() {
-      const match = location.hash.match(/^#job\/(.+)$/);
+      if (location.hash === "#register") {
+        if (state.selectedJobId) renderRegister();
+        else showMain(false);
+        return;
+      }
+      const match = location.hash.match(/^#job\\/(.+)$/);
       if (match) openJob(decodeURIComponent(match[1]), false);
       else showMain(false);
     }
@@ -606,6 +665,28 @@
         if (location.hash.startsWith("#job/")) history.back();
         else showMain();
       }
+    });
+    $("#bottomActionButton").addEventListener("click", () => {
+      if (location.hash === "#register") $("#registerForm").requestSubmit();
+      else showRegister(true);
+    });
+    $("#registerBackButton").addEventListener("click", () => {
+      if (location.hash === "#register") history.back();
+      else if (state.selectedJobId) openJob(state.selectedJobId, false);
+    });
+    $("#registerForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = $("#registerName").value.trim();
+      const email = $("#registerEmail").value.trim();
+      const password = $("#registerPassword").value;
+      const confirmPassword = $("#registerConfirmPassword").value;
+      let message = "";
+      if (name.length < 2) message = "Please enter your full name.";
+      else if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) message = "Please enter a valid email address.";
+      else if (password.length < 8) message = "Password must contain at least 8 characters.";
+      else if (password !== confirmPassword) message = "Passwords do not match.";
+      else message = "Form validated. Account creation is not connected to an authentication service yet.";
+      $("#registerMessage").textContent = message;
     });
     $("#refreshButton").addEventListener("click", () => loadJobs());
     $("#brandHome").addEventListener("click", event => {
