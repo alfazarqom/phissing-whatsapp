@@ -625,12 +625,14 @@
       $("#registerPage").classList.add("hidden");
       $("#bottomAction").classList.add("hidden");
       $("#appFooter").classList.remove("hidden");
+      $("#legalFooter").classList.remove("hidden");
       $("#mainPage").classList.remove("hidden");
       renderResults();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function routeFromHash() {
       if (location.hash === "#register") {
+        state.selectedJobId = state.selectedJobId || (history.state && history.state.jobId) || null;
         if (state.selectedJobId) renderRegister();
         else showMain(false);
         return;
