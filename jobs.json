@@ -51,7 +51,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -107,7 +112,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -163,7 +168,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -219,7 +229,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -275,7 +290,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -331,7 +351,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -387,7 +412,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -443,7 +473,12 @@
       "employment_pass": false,
       "visa_sponsorship": true,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -499,7 +534,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -555,7 +595,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -611,7 +656,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -667,7 +717,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -723,7 +778,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -779,7 +839,21 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan",
+        "Bangladesh",
+        "Bhutan",
+        "Cambodia",
+        "India",
+        "Laos",
+        "Myanmar",
+        "Philippines",
+        "Sri Lanka",
+        "Thailand"
       ]
     }
   },
@@ -835,7 +909,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -891,7 +970,21 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan",
+        "Bangladesh",
+        "Bhutan",
+        "Cambodia",
+        "India",
+        "Laos",
+        "Myanmar",
+        "Philippines",
+        "Sri Lanka",
+        "Thailand"
       ]
     }
   },
@@ -947,7 +1040,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1003,7 +1101,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1059,7 +1162,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1115,7 +1223,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1171,7 +1284,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1227,7 +1345,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1283,7 +1406,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1339,7 +1467,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1395,7 +1528,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1451,7 +1589,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1507,7 +1650,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1563,7 +1711,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1619,7 +1772,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1675,7 +1833,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1731,7 +1894,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1787,7 +1955,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1843,7 +2016,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1899,7 +2077,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -1955,7 +2138,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2011,7 +2199,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2067,7 +2260,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -2123,7 +2316,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2179,7 +2377,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2235,7 +2438,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -2291,7 +2494,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2347,7 +2555,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -2403,7 +2611,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2459,7 +2672,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -2515,7 +2728,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2571,7 +2789,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2627,7 +2850,12 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "Malaysia",
+        "China",
+        "Hong Kong (HKSAR passport)",
+        "Macau",
+        "South Korea",
+        "Taiwan"
       ]
     }
   },
@@ -2683,7 +2911,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -2739,7 +2967,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   },
@@ -2795,7 +3023,7 @@
       "employment_pass": false,
       "visa_sponsorship": false,
       "eligible_nationalities": [
-        "Not specified by employer"
+        "All nationalities"
       ]
     }
   }
