@@ -27,13 +27,14 @@
       -webkit-font-smoothing: antialiased;
     }
     * { box-sizing: border-box; }
-    html { min-height: 100%; scroll-behavior: smooth; }
-    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); }
     button, input, select { font: inherit; }
     button { cursor: pointer; }
     a { color: inherit; }
-    .app { min-height: 100vh; display: flex; flex-direction: column; }
-    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(245,245,247,.88); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid rgba(229,229,234,.8); }
+    #AppLayout { width: 100%; max-width: 500px; height: 100%; margin: 0 auto; display: flex; flex-direction: column; overflow: hidden; position: relative; background: var(--bg); }
+    .topbar { position: relative; flex: 0 0 auto; z-index: 20; background: rgba(245,245,247,.88); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid rgba(229,229,234,.8); }
     .topbar-inner { max-width: 1160px; margin: auto; padding: 13px 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 750; letter-spacing: -.45px; font-size: 17px; }
     .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; color: white; background: var(--primary); box-shadow: 0 5px 12px rgba(0,122,255,.2); }
@@ -45,7 +46,7 @@
     .icon-button:hover { border-color: #b8d7ff; color: var(--primary); background: #f8fbff; }
     .icon-button:disabled { opacity: .55; cursor: wait; }
     .icon-button svg { width: 18px; height: 18px; }
-    main { width: 100%; flex: 1; min-height: 0; }
+    main { width: 100%; flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior-y: contain; -webkit-overflow-scrolling: touch; }
     .container { width: min(100% - 40px, 1116px); margin: 0 auto; padding: 34px 0 56px; }
     .hero { margin-bottom: 25px; }
     .eyebrow { color: var(--primary); font-size: 11px; font-weight: 800; letter-spacing: 1.35px; text-transform: uppercase; margin-bottom: 10px; }
@@ -130,7 +131,7 @@
     .location-field div { font-size: 12px; color: #55555c; overflow-wrap: anywhere; line-height: 1.45; }
     .map-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; color: var(--primary); font-size: 12px; font-weight: 700; text-decoration: none; }
     .map-link svg { width: 15px; height: 15px; }
-    footer { width: min(100% - 40px,1116px); margin: 0 auto; padding: 18px 0 26px; color: #9a9aa0; font-size: 10px; line-height: 1.5; text-align: center; }
+    footer { flex: 0 0 auto; width: min(100% - 40px,460px); margin: 0 auto; padding: 9px 0 max(10px, env(safe-area-inset-bottom)); color: #9a9aa0; font-size: 9px; line-height: 1.4; text-align: center; }
     .hidden { display: none !important; }
     .spin { animation: spin .9s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -165,7 +166,7 @@
   </style>
 </head>
 <body>
-  <div class="app">
+  <div id="AppLayout" class="app">
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="#" aria-label="Singapore Jobs home" id="brandHome">
@@ -499,7 +500,7 @@
         detailSection("Location", locationBody);
       $("#mainPage").classList.add("hidden");
       $("#detailPage").classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "instant" });
+      $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function openJob(id, push = true) {
       const job = state.jobs.find(item => item.id === id);
@@ -514,14 +515,14 @@
       $("#mainPage").classList.add("hidden");
       $("#detailPage").classList.remove("hidden");
       $("#detailContent").innerHTML = '<div class="state"><div class="state-icon">' + svg("alert") + '</div><h2>Job not found</h2><p>This job ID is not available in the current data source.</p><button class="primary-button" id="backButton" type="button">Back to jobs</button></div>';
-      window.scrollTo({ top: 0, behavior: "instant" });
+      $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function showMain(push = false) {
       if (push) history.pushState({}, "", location.pathname + location.search);
       $("#detailPage").classList.add("hidden");
       $("#mainPage").classList.remove("hidden");
       renderResults();
-      window.scrollTo({ top: 0, behavior: "instant" });
+      $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function routeFromHash() {
       const match = location.hash.match(/^#job\/(.+)$/);
