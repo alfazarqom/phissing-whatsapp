@@ -28,8 +28,8 @@
     }
     * { box-sizing: border-box; }
     html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
-    html { scroll-behavior: smooth; touch-action: manipulation; }
-    body { background: var(--bg); color: var(--text); touch-action: manipulation; }
+    html { scroll-behavior: smooth; touch-action: pan-y; }
+    body { background: var(--bg); color: var(--text); touch-action: pan-y; }
     button, input, select { font: inherit; }
     button { cursor: pointer; }
     a { color: inherit; }
@@ -57,9 +57,19 @@
     .search-wrap > span { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #96969b; width: 19px; height: 19px; pointer-events: none; display: inline-flex; align-items: center; justify-content: center; }
     .search-wrap > span svg { width: 19px; height: 19px; }
     .search-input { width: 100%; height: 50px; border: 1px solid var(--border); border-radius: 15px; outline: none; background: var(--surface); padding: 0 15px 0 45px; color: var(--text); font-size: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.018); transition: .18s; }
-    .search-input:focus, .sort-select:focus { border-color: #80baff; box-shadow: 0 0 0 4px rgba(0,122,255,.09); }
+    .search-input:focus, .sort-button:focus { border-color: #80baff; box-shadow: 0 0 0 4px rgba(0,122,255,.09); }
     .search-input::placeholder { color: #a0a0a5; }
-    .sort-select { width: 100%; height: 50px; border: 1px solid var(--border); border-radius: 15px; outline: none; background: var(--surface); color: #55555a; padding: 0 13px; font-size: 13px; }
+    .sort-button { width:100%; min-height:50px; display:flex; align-items:center; justify-content:space-between; gap:10px; border:1px solid var(--border); border-radius:15px; background:var(--surface); color:#55555a; padding:0 14px; font-size:13px; text-align:left; }
+    .sort-button svg { width:17px; height:17px; flex:0 0 auto; color:var(--muted); }
+    .sort-sheet-overlay { position:absolute; inset:0; z-index:50; display:flex; align-items:flex-end; justify-content:center; padding:12px; background:rgba(20,25,35,.32); }
+    .sheet-backdrop { position:absolute; inset:0; border:0; background:transparent; }
+    .sort-sheet-panel { position:relative; z-index:1; width:min(100%,500px); padding:18px; border:1px solid var(--border); border-radius:22px; background:var(--surface); box-shadow:0 12px 40px rgba(0,0,0,.18); }
+    .sort-sheet-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+    .sort-sheet-head h2 { margin:0; font-size:16px; }
+    .sort-sheet-close { width:34px; height:34px; border:0; border-radius:50%; background:#f1f2f5; color:#555; font-size:20px; }
+    .sort-option { width:100%; min-height:46px; display:flex; align-items:center; justify-content:space-between; gap:10px; border:0; border-bottom:1px solid #f0f0f2; background:transparent; color:var(--text); text-align:left; font-size:14px; }
+    .sort-option:last-child { border-bottom:0; }
+    .sort-option[aria-pressed="true"] { color:var(--primary); font-weight:750; }
     .category-row { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 10px; scrollbar-width: none; }
     .category-row::-webkit-scrollbar { display: none; }
     .chip { flex: 0 0 auto; min-height: 35px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: #66666c; padding: 0 14px; font-size: 12px; font-weight: 650; transition: .18s; white-space: nowrap; }
@@ -147,14 +157,13 @@
     .hidden { display: none !important; }
     .spin { animation: spin .9s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
-    @media (min-width: 680px) { .job-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; } .job-card { padding: 17px; } }
-    @media (min-width: 1020px) { .job-grid { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+    @media (min-width: 680px) { .job-card { padding: 17px; } }
     @media (max-width: 520px) {
       .topbar-inner { padding: 11px 16px; }
       .container { width: min(100% - 28px,1116px); padding: 27px 0 42px; }
       footer { width: min(100% - 28px,1116px); }
       .toolbar { grid-template-columns: minmax(0,1fr); gap: 9px; margin-top: 20px; }
-      .sort-select { height: 43px; }
+      .sort-button { min-height:43px; }
       .search-input { height: 48px; }
       .hero p { font-size: 13px; }
       .job-grid { gap: 10px; }
@@ -206,13 +215,19 @@
               <span id="searchIcon"></span>
               <input class="search-input" id="searchInput" type="search" placeholder="Search job title, company, location..." autocomplete="off" aria-label="Search jobs">
             </div>
-            <select class="sort-select" id="sortSelect" aria-label="Sort jobs">
-              <option value="default">Recommended · Default</option>
-              <option value="salary-desc">Salary · Highest first</option>
-              <option value="salary-asc">Salary · Lowest first</option>
-              <option value="title-asc">Job title · A–Z</option>
-              <option value="company-asc">Company · A–Z</option>
-            </select>
+            <button class="sort-button" id="sortButton" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="sortSheet"><span id="sortButtonLabel">Recommended · Default</span><i data-lucide="chevron-down" aria-hidden="true"></i></button>
+          </div>
+          <div class="sort-sheet-overlay hidden" id="sortSheet">
+            <button class="sheet-backdrop" type="button" aria-label="Close sorting options" data-close-sort></button>
+            <section class="sort-sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sortSheetTitle">
+              <div class="sort-sheet-head"><h2 id="sortSheetTitle">Sort jobs</h2><button class="sort-sheet-close" type="button" aria-label="Close" data-close-sort>×</button></div>
+              <button class="sort-option" type="button" data-sort="default" aria-pressed="true">Recommended · Default</button>
+              <button class="sort-option" type="button" data-sort="salary-desc" aria-pressed="false">Salary · Highest first</button>
+              <button class="sort-option" type="button" data-sort="salary-asc" aria-pressed="false">Salary · Lowest first</button>
+              <button class="sort-option" type="button" data-sort="title-asc" aria-pressed="false">Job title · A–Z</button>
+              <button class="sort-option" type="button" data-sort="company-asc" aria-pressed="false">Company · A–Z</button>
+              <p class="updated">Salary is ranked only within the same currency and pay period.</p>
+            </section>
           </div>
           <div class="category-row" id="categoryFilters" aria-label="Filter by category"></div>
         </section>
@@ -297,13 +312,13 @@
       package: "package", users: "users", "clipboard-list": "clipboard-list",
       wrench: "wrench", "shield-check": "shield-check", "hard-hat": "hard-hat",
       utensils: "utensils", factory: "factory", truck: "truck",
-      close: "x", building: "building-2"
+      close: "x", building: "building-2", map: "map"
     };
     const validLucideIcons = new Set([
       "arrow-left", "map-pin", "clock", "arrow-right", "alert-circle",
       "refresh-cw", "briefcase", "search", "package", "users",
       "clipboard-list", "wrench", "shield-check", "hard-hat",
-      "utensils", "factory", "truck", "x", "building-2"
+      "utensils", "factory", "truck", "x", "building-2", "map", "chevron-down"
     ]);
 
     function iconMarkup(name, className = "") {
@@ -319,8 +334,6 @@
         window.lucide.createIcons({ attrs: { "stroke-width": 1.8 } });
       }
     }
-    const iconObserver = new MutationObserver(renderLucideIcons);
-    iconObserver.observe(document.body, { childList: true, subtree: true });
     const lucideScript = document.querySelector('script[src*="lucide"]');
     if (lucideScript) lucideScript.addEventListener("load", renderLucideIcons, { once: true });
 
@@ -396,12 +409,20 @@
       if (mode === "title-asc") return result.sort((a,b) => clean(a.title).localeCompare(clean(b.title)));
       if (mode === "company-asc") return result.sort((a,b) => clean(a.company).localeCompare(clean(b.company)));
       if (mode !== "salary-desc" && mode !== "salary-asc") return result;
+      const groups = new Map();
+      result.forEach(job => {
+        const salary = salaryComparable(job);
+        if (!salary) return;
+        const key = salary.currency + "|" + salary.period;
+        if (!groups.has(key)) groups.set(key, groups.size);
+      });
       return result.sort((a,b) => {
         const x = salaryComparable(a), y = salaryComparable(b);
         if (!x && !y) return 0;
         if (!x) return 1;
         if (!y) return -1;
-        if (x.currency !== y.currency || x.period !== y.period) return 0;
+        const groupOrder = groups.get(x.currency + "|" + x.period) - groups.get(y.currency + "|" + y.period);
+        if (groupOrder) return groupOrder;
         return mode === "salary-desc" ? y.max - x.max : x.min - y.min;
       });
     }
@@ -451,9 +472,11 @@
           (noSource ? "The data source currently contains no valid job listings." : "Try another keyword or choose a different category.") +
           '</p>' + (noSource ? '<button class="primary-button" type="button" id="retryButton">Try again</button>' : '<button class="primary-button" type="button" id="clearFiltersButton">Clear search and filters</button>') +
           '</div>';
+        renderLucideIcons();
         return;
       }
       $("#contentArea").innerHTML = '<div class="job-grid">' + state.filteredJobs.map(renderCard).join("") + '</div>';
+      renderLucideIcons();
     }
     function detailSection(title, body) {
       if (!body) return "";
@@ -551,7 +574,9 @@
       $("#detailPage").classList.remove("hidden");
       $("#legalFooter").classList.add("hidden");
       $("#bottomAction").classList.remove("hidden");
+      $("#appFooter").classList.add("hidden");
       $("#bottomActionButton").textContent = "Apply";
+      renderLucideIcons();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function openJob(id, push = true) {
@@ -567,7 +592,10 @@
     function renderNotFound() {
       $("#mainPage").classList.add("hidden");
       $("#detailPage").classList.remove("hidden");
+      $("#appFooter").classList.add("hidden");
+      $("#bottomAction").classList.remove("hidden");
       $("#detailContent").innerHTML = '<div class="state"><div class="state-icon">' + iconMarkup("alert") + '</div><h2>Job not found</h2><p>This job ID is not available in the current data source.</p><button class="primary-button" id="backButton" type="button">Back to jobs</button></div>';
+      renderLucideIcons();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function renderRegister() {
@@ -577,10 +605,11 @@
       $("#detailPage").classList.add("hidden");
       $("#registerPage").classList.remove("hidden");
       $("#registerJobSummary").textContent = "Applying for " + clean(job.title) + " at " + (clean(job.company) || "Company not provided") + " · " + job.id;
-      $("#legalFooter").classList.add("hidden");
+      $("#appFooter").classList.add("hidden");
       $("#bottomAction").classList.remove("hidden");
       $("#bottomActionButton").textContent = "Create Account";
       $("#registerMessage").textContent = "";
+      renderLucideIcons();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function showRegister(push = true) {
@@ -590,10 +619,12 @@
     }
     function showMain(push = false) {
       if (push) history.pushState({}, "", location.pathname + location.search);
+      else if (location.hash) history.replaceState({}, "", location.pathname + location.search);
+      state.selectedJobId = null;
       $("#detailPage").classList.add("hidden");
       $("#registerPage").classList.add("hidden");
       $("#bottomAction").classList.add("hidden");
-      $("#legalFooter").classList.remove("hidden");
+      $("#appFooter").classList.remove("hidden");
       $("#mainPage").classList.remove("hidden");
       renderResults();
       $("main").scrollTo({ top: 0, behavior: "instant" });
@@ -675,6 +706,7 @@
       }
     }
 
+    updateSortSheet();
     $("#brandIcon").innerHTML = iconMarkup("briefcase");
     $("#searchIcon").innerHTML = iconMarkup("search");
     $("#refreshButton").innerHTML = iconMarkup("refresh");
@@ -682,9 +714,34 @@
       state.query = event.target.value;
       applyFilters();
     });
-    $("#sortSelect").addEventListener("change", event => {
-      state.sort = event.target.value;
-      applyFilters();
+
+    const sortLabels = {
+      "default": "Recommended · Default",
+      "salary-desc": "Salary · Highest first",
+      "salary-asc": "Salary · Lowest first",
+      "title-asc": "Job title · A–Z",
+      "company-asc": "Company · A–Z"
+    };
+    function updateSortSheet() {
+      $("#sortButtonLabel").textContent = sortLabels[state.sort] || sortLabels.default;
+      document.querySelectorAll("[data-sort]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.sort === state.sort)));
+    }
+    function closeSortSheet() {
+      $("#sortSheet").classList.add("hidden");
+      $("#sortButton").setAttribute("aria-expanded", "false");
+    }
+    $("#sortButton").addEventListener("click", () => {
+      $("#sortSheet").classList.remove("hidden");
+      $("#sortButton").setAttribute("aria-expanded", "true");
+    });
+    $("#sortSheet").addEventListener("click", event => {
+      const option = event.target.closest("[data-sort]");
+      if (option) {
+        state.sort = option.dataset.sort;
+        updateSortSheet();
+        closeSortSheet();
+        applyFilters();
+      } else if (event.target.closest("[data-close-sort]")) closeSortSheet();
     });
     $("#categoryFilters").addEventListener("click", event => {
       const button = event.target.closest("[data-category]");
@@ -702,7 +759,8 @@
         state.selectedCategory = "All Jobs";
         state.sort = "default";
         $("#searchInput").value = "";
-        $("#sortSelect").value = "default";
+        state.sort = "default";
+        updateSortSheet();
         renderCategories();
         applyFilters();
       }
@@ -729,7 +787,7 @@
       const confirmPassword = $("#registerConfirmPassword").value;
       let message = "";
       if (name.length < 2) message = "Please enter your full name.";
-      else if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) message = "Please enter a valid email address.";
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) message = "Please enter a valid email address.";
       else if (password.length < 8) message = "Password must contain at least 8 characters.";
       else if (password !== confirmPassword) message = "Passwords do not match.";
       else message = "Form validated. Account creation is not connected to an authentication service yet.";
@@ -738,8 +796,7 @@
     $("#refreshButton").addEventListener("click", () => loadJobs());
     $("#brandHome").addEventListener("click", event => {
       event.preventDefault();
-      if (location.hash.startsWith("#job/")) history.pushState({}, "", location.pathname + location.search);
-      showMain();
+      showMain(true);
     });
     window.addEventListener("popstate", routeFromHash);
     window.addEventListener("hashchange", routeFromHash);
