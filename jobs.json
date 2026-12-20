@@ -36,16 +36,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG002",
@@ -84,16 +75,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG003",
@@ -132,16 +114,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG004",
@@ -180,16 +153,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG005",
@@ -228,16 +192,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG006",
@@ -276,16 +231,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG007",
@@ -324,16 +270,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG008",
@@ -372,16 +309,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG009",
@@ -420,16 +348,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG010",
@@ -468,16 +387,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG011",
@@ -516,16 +426,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG012",
@@ -564,16 +465,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG013",
@@ -612,16 +504,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG014",
@@ -660,16 +543,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG015",
@@ -708,16 +582,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG016",
@@ -756,16 +621,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG017",
@@ -804,16 +660,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG018",
@@ -852,16 +699,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG019",
@@ -900,16 +738,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG020",
@@ -948,16 +777,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG021",
@@ -996,16 +816,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG022",
@@ -1044,16 +855,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG023",
@@ -1092,16 +894,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG024",
@@ -1140,16 +933,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG025",
@@ -1188,16 +972,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG026",
@@ -1236,16 +1011,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG027",
@@ -1284,16 +1050,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG028",
@@ -1332,16 +1089,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG029",
@@ -1380,16 +1128,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG030",
@@ -1428,16 +1167,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG031",
@@ -1476,16 +1206,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG032",
@@ -1524,16 +1245,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG033",
@@ -1572,16 +1284,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG034",
@@ -1620,16 +1323,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG035",
@@ -1668,16 +1362,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG036",
@@ -1716,16 +1401,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG037",
@@ -1764,16 +1440,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG038",
@@ -1812,16 +1479,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG039",
@@ -1860,16 +1518,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG040",
@@ -1908,16 +1557,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG041",
@@ -1956,16 +1596,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG042",
@@ -2004,16 +1635,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG043",
@@ -2052,16 +1674,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG044",
@@ -2100,16 +1713,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG045",
@@ -2148,16 +1752,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG046",
@@ -2196,16 +1791,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG047",
@@ -2244,16 +1830,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG048",
@@ -2292,16 +1869,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG049",
@@ -2340,16 +1908,7 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   },
   {
     "id": "SG050",
@@ -2388,15 +1947,6 @@
       "employment_pass": null,
       "visa_sponsorship": null,
       "eligible_nationalities": []
-    },
-    "application": {
-      "source_name": null,
-      "source_url": null,
-      "application_url": null,
-      "posted_at": null,
-      "closing_date": null
-    },
-    "status": "unverified",
-    "last_verified_at": null
+    }
   }
 ]
