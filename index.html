@@ -233,7 +233,7 @@
       </div>
       <div class="container hidden" id="registerPage">
         <section class="register-card">
-          <button type="button" class="back-button" id="registerBackButton">${svg("back")}Back to job details</button>
+          <button type="button" class="back-button" id="registerBackButton">' + svg("back") + 'Back to job details</button>
           <h1>Create your account</h1>
           <p class="register-intro">Create an account to continue with your job application.</p>
           <div class="register-job" id="registerJobSummary"></div>
@@ -584,7 +584,7 @@
         else showMain(false);
         return;
       }
-      const match = location.hash.match(/^#job\\/(.+)$/);
+      const match = location.hash.match(/^#job\/(.+)$/);
       if (match) openJob(decodeURIComponent(match[1]), false);
       else showMain(false);
     }
