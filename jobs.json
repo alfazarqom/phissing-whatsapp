@@ -6,7 +6,10 @@
     "location": "Tuas North",
     "salary": "1800-2500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse operations by handling incoming goods, organizing stock, and preparing items for storage or dispatch.",
+    "full_description": "The Warehouse Operator supports the day-to-day movement and organization of goods within a warehouse. Typical work in this occupation can include receiving deliveries, checking and arranging stock, preparing items for dispatch, and keeping work areas orderly. Exact duties, equipment requirements, and shift arrangements should be confirmed with the employer."
   },
   {
     "id": "SG002",
@@ -15,7 +18,10 @@
     "location": "Serangoon",
     "salary": "3000-4400",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "users",
+    "description": "Supports recruitment activities by coordinating candidates, vacancies, and hiring communication.",
+    "full_description": "The Recruitment Consultant works with employers and job candidates during the hiring process. The role may involve understanding vacancy requirements, sourcing and screening applicants, arranging interviews, communicating with candidates and clients, and following up on recruitment progress. Specific targets, industry coverage, and experience requirements should be confirmed with the employer."
   },
   {
     "id": "SG003",
@@ -24,7 +30,10 @@
     "location": "Central Region",
     "salary": null,
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "briefcase",
+    "description": "Supports business development by identifying prospects and helping progress customer opportunities.",
+    "full_description": "The Business Development Representative helps build business opportunities by researching potential customers, initiating contact, understanding business needs, and supporting the sales pipeline. The role may include prospect outreach, lead qualification, coordinating meetings, maintaining customer information, and working with sales colleagues. Product scope, targets, and territory should be confirmed with the employer."
   },
   {
     "id": "SG004",
@@ -33,7 +42,10 @@
     "location": "Tanjong Pagar",
     "salary": "3000-4000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "file-check",
+    "description": "Coordinates immigration case administration and supports the preparation and tracking of case documents.",
+    "full_description": "The Immigration Case Coordinator supports the administration of immigration-related cases. Work may include collecting and checking supporting documents, tracking case progress, coordinating appointments or information requests, communicating with relevant parties, and maintaining accurate records. The exact case types, regulatory responsibilities, and required qualifications should be confirmed with the employer."
   },
   {
     "id": "SG005",
@@ -42,7 +54,10 @@
     "location": "West Region",
     "salary": "1900-2200",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG006",
@@ -51,7 +66,10 @@
     "location": "Central Region",
     "salary": "2200-3000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG007",
@@ -60,7 +78,10 @@
     "location": "Singapore",
     "salary": "2200-2600",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG008",
@@ -69,7 +90,10 @@
     "location": "East Region",
     "salary": "2000-2500",
     "type": "Contract",
-    "work_permit": true
+    "work_permit": true,
+    "icon": "settings",
+    "description": "Operates CNC machinery to produce machined components according to job specifications.",
+    "full_description": "The CNC Machinist operates computer numerical control machinery to manufacture or process components. Typical responsibilities may include preparing machines and materials, loading programs, monitoring machining operations, checking finished parts against specifications, and maintaining a safe and orderly work area. Machine types, programming skills, tolerances, and shift requirements should be verified with the employer."
   },
   {
     "id": "SG009",
@@ -78,7 +102,10 @@
     "location": "North Region",
     "salary": "2500-2700",
     "type": "Full-time",
-    "work_permit": true
+    "work_permit": true,
+    "icon": "shield-check",
+    "description": "Carries out enforcement-related duties and helps ensure rules and procedures are followed.",
+    "full_description": "The Enforcement Officer performs duties intended to support compliance with applicable rules, regulations, or site procedures. Depending on the assignment, work may include monitoring designated areas, observing and reporting potential breaches, documenting incidents, and communicating with members of the public or relevant teams. The employer should confirm the authority, work environment, training, and specific enforcement scope."
   },
   {
     "id": "SG010",
@@ -87,7 +114,10 @@
     "location": "Tuas",
     "salary": null,
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "clipboard-list",
+    "description": "Provides administrative and human resources support, including records and routine coordination.",
+    "full_description": "The Admin / HR Assistant supports office administration and human resources processes. Tasks may include maintaining employee and office records, organizing documents, assisting with recruitment or onboarding administration, coordinating schedules, and responding to routine enquiries. The precise systems used, confidentiality requirements, and HR responsibilities should be confirmed with the employer."
   },
   {
     "id": "SG011",
@@ -96,7 +126,10 @@
     "location": "Upper Paya Lebar",
     "salary": "3000-3500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "hard-hat",
+    "description": "Supports workplace safety and health coordination and the administration of safety procedures.",
+    "full_description": "The WSH Coordinator assists with workplace safety and health activities. The role may involve coordinating safety documentation, supporting inspections and briefings, following up on corrective actions, and helping teams maintain compliance with workplace procedures. Required certifications, site experience, and statutory responsibilities must be confirmed with the employer."
   },
   {
     "id": "SG012",
@@ -105,7 +138,10 @@
     "location": "Defu Industrial Park",
     "salary": "2400-2900",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG013",
@@ -114,7 +150,10 @@
     "location": "Somerset",
     "salary": "2300-2500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "utensils",
+    "description": "Assists kitchen staff with food preparation and general kitchen tasks.",
+    "full_description": "The Kitchen Helper supports daily kitchen operations by assisting with basic food preparation, organizing ingredients and utensils, keeping workstations clean, and helping the kitchen team as needed. Food-handling requirements, working hours, and the exact scope of preparation duties should be confirmed with the employer."
   },
   {
     "id": "SG014",
@@ -123,7 +162,10 @@
     "location": "Central Region",
     "salary": "2400-3300",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "utensils",
+    "description": "Supports food service and kitchen operations, including preparation and customer-facing tasks as assigned.",
+    "full_description": "The Service Crew / Kitchen Assistant helps maintain smooth food service operations. Depending on the workplace, duties may include preparing service areas, assisting with simple food preparation, serving customers, replenishing items, and cleaning work areas. The balance between front-of-house and kitchen duties should be confirmed with the employer."
   },
   {
     "id": "SG015",
@@ -132,7 +174,10 @@
     "location": "Central Region",
     "salary": "2500-2900",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "utensils",
+    "description": "Maintains kitchen cleanliness and supports washing and sanitation of kitchen items and work areas.",
+    "full_description": "The Kitchen Steward helps maintain a clean and orderly kitchen environment. Typical tasks may include washing cookware and utensils, cleaning kitchen surfaces, handling waste appropriately, and supporting basic sanitation routines. Equipment, hygiene standards, and shift arrangements should be confirmed with the employer."
   },
   {
     "id": "SG016",
@@ -141,7 +186,10 @@
     "location": "Senoko",
     "salary": "2500-2800",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "utensils",
+    "description": "Assists kitchen staff with food preparation and general kitchen tasks.",
+    "full_description": "The Kitchen Helper supports daily kitchen operations by assisting with basic food preparation, organizing ingredients and utensils, keeping workstations clean, and helping the kitchen team as needed. Food-handling requirements, working hours, and the exact scope of preparation duties should be confirmed with the employer."
   },
   {
     "id": "SG017",
@@ -150,7 +198,10 @@
     "location": "East Region",
     "salary": "2000-3000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "factory",
+    "description": "Assists production activities and supports the workflow of manufacturing operations.",
+    "full_description": "The Production Assistant supports routine activities in a production environment. Work may include preparing materials, assisting with production processes, handling products, checking items, packing output, and keeping the work area organized. The specific products, machinery, physical requirements, and shift pattern should be confirmed with the employer."
   },
   {
     "id": "SG018",
@@ -159,7 +210,10 @@
     "location": "West Region",
     "salary": "2200-2500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG019",
@@ -168,7 +222,10 @@
     "location": "Tuas",
     "salary": "2500-3600",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG020",
@@ -177,7 +234,10 @@
     "location": "North Region",
     "salary": "1900-2400",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG021",
@@ -186,7 +246,10 @@
     "location": "West Region",
     "salary": "1900-2200",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG022",
@@ -195,7 +258,10 @@
     "location": "Central Region",
     "salary": "2200-3000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG023",
@@ -204,7 +270,10 @@
     "location": "East Region",
     "salary": "2200-3300",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG024",
@@ -213,7 +282,10 @@
     "location": "Joo Koon",
     "salary": "1900-2500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG025",
@@ -222,7 +294,10 @@
     "location": "Boon Lay",
     "salary": "2000-2400",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG026",
@@ -231,7 +306,10 @@
     "location": "West Region",
     "salary": "2500-3700",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG027",
@@ -240,7 +318,10 @@
     "location": "Clementi",
     "salary": "1800-2400",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG028",
@@ -249,7 +330,10 @@
     "location": "East Region",
     "salary": "2600-3800",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG029",
@@ -258,7 +342,10 @@
     "location": "Tuas North",
     "salary": "1800-2500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG030",
@@ -267,7 +354,10 @@
     "location": "West Region",
     "salary": "2600-3600",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package-check",
+    "description": "Picks and packs items accurately for order preparation and dispatch.",
+    "full_description": "The Warehouse Picker & Packer prepares goods for dispatch by locating items, checking order details, packing products, and organizing completed orders. The role may also involve labeling, stock handling, and maintaining an orderly packing area. Productivity expectations, handling requirements, and any scanning systems should be confirmed with the employer."
   },
   {
     "id": "SG031",
@@ -276,7 +366,10 @@
     "location": "Kampong Ubi",
     "salary": "2300",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "package",
+    "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
+    "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer."
   },
   {
     "id": "SG032",
@@ -285,7 +378,10 @@
     "location": "Penjuru Crescent",
     "salary": "2000-2500",
     "type": "Contract/Temp",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "boxes",
+    "description": "Supports warehouse inventory, stock handling, and store operations.",
+    "full_description": "The Store Specialist (Warehouse) supports the control and movement of materials in a warehouse or store environment. Responsibilities may include receiving and issuing items, arranging stock, updating inventory records, and preparing materials for internal use or dispatch. The employer should confirm the inventory systems, material types, and any technical or safety requirements."
   },
   {
     "id": "SG033",
@@ -294,7 +390,10 @@
     "location": "East Region",
     "salary": "2000-3000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "factory",
+    "description": "Assists production activities and supports the workflow of manufacturing operations.",
+    "full_description": "The Production Assistant supports routine activities in a production environment. Work may include preparing materials, assisting with production processes, handling products, checking items, packing output, and keeping the work area organized. The specific products, machinery, physical requirements, and shift pattern should be confirmed with the employer."
   },
   {
     "id": "SG034",
@@ -303,7 +402,10 @@
     "location": "East Region",
     "salary": "3500-4000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Delivers goods to assigned destinations and supports safe, timely delivery operations.",
+    "full_description": "The Delivery Driver transports goods to assigned destinations and supports the delivery process. Duties may include checking delivery information, loading or unloading items as required, following planned routes, obtaining delivery acknowledgements, and maintaining vehicle condition. The required licence class, vehicle type, delivery area, and schedule should be confirmed with the employer."
   },
   {
     "id": "SG035",
@@ -312,7 +414,10 @@
     "location": "North Region",
     "salary": "2800-3300",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Drives assigned vehicles and supports transportation or delivery operations in accordance with licence requirements.",
+    "full_description": "The Class 3 / 4 Driver operates an assigned vehicle for transportation or delivery duties. Work may include checking the vehicle before use, following assigned routes, handling goods where required, completing delivery records, and observing road and workplace safety procedures. The exact licence class, vehicle category, experience, and job duties should be confirmed with the employer."
   },
   {
     "id": "SG036",
@@ -321,7 +426,10 @@
     "location": "Tampines North",
     "salary": "2300",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Operates a Class 3 vehicle for assigned driving and transport duties.",
+    "full_description": "The Driver (Class 3) performs driving duties using a vehicle that requires the relevant Singapore Class 3 licence. Responsibilities may include vehicle checks, transporting goods or personnel as assigned, following routes and schedules, and completing related records. The employer should confirm the vehicle type, licence validity requirements, work schedule, and whether loading duties are included."
   },
   {
     "id": "SG037",
@@ -330,7 +438,10 @@
     "location": "Clementi Central",
     "salary": "2400-3600",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Operates a Class 4 vehicle for assigned transport and logistics activities.",
+    "full_description": "The Class 4 Driver drives vehicles requiring a Singapore Class 4 licence and supports assigned transportation tasks. Duties may include pre-trip checks, safe vehicle operation, route coordination, and assisting with loading or unloading when required. The specific vehicle, licence conditions, experience, and operating schedule should be confirmed with the employer."
   },
   {
     "id": "SG038",
@@ -339,7 +450,10 @@
     "location": "West Region",
     "salary": "1800-2400",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Drives a lorry for assigned goods transportation and delivery tasks.",
+    "full_description": "The Lorry Driver transports goods using a lorry and follows assigned collection and delivery arrangements. Work may include checking the vehicle, securing loads, planning or following routes, coordinating with receiving parties, and completing delivery documentation. The required licence class, vehicle size, loading responsibilities, and working hours should be verified with the employer."
   },
   {
     "id": "SG039",
@@ -348,7 +462,10 @@
     "location": "Jurong East",
     "salary": "2500-3500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Supports parcel or goods delivery through assigned driving routes and delivery tasks.",
+    "full_description": "The Class 3 Driver supports transportation and delivery operations by driving an eligible vehicle on assigned routes. Responsibilities may include collecting and delivering items, checking shipment details, maintaining delivery records, and following safe driving practices. The employer should confirm the vehicle type, route expectations, parcel-handling duties, and licence requirements."
   },
   {
     "id": "SG040",
@@ -357,7 +474,10 @@
     "location": "Changi",
     "salary": "3200-3700",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Operates a Class 4 vehicle and carries out assigned transportation duties safely.",
+    "full_description": "The Class 4 Driver is responsible for operating a vehicle that requires the relevant Class 4 driving licence. The work may involve vehicle inspections, transporting goods, following delivery or collection schedules, and coordinating with dispatch or site personnel. Confirm the vehicle category, licence and experience requirements, and exact duties with the employer."
   },
   {
     "id": "SG041",
@@ -366,7 +486,10 @@
     "location": "Clementi",
     "salary": "2400-2600",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Carries out delivery driving duties using a vehicle requiring a Class 3 licence.",
+    "full_description": "The Class 3 Delivery Driver transports orders or goods to assigned destinations. Duties may include checking delivery lists, loading and unloading items when required, following routes, confirming deliveries, and maintaining vehicle readiness. The employer should confirm the vehicle type, delivery area, physical requirements, and licence conditions."
   },
   {
     "id": "SG042",
@@ -375,7 +498,10 @@
     "location": "West Region",
     "salary": "3500-5000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Drives a Class 4 vehicle for logistics and goods transportation assignments.",
+    "full_description": "The Class 4 Driver supports logistics operations by driving an assigned Class 4 vehicle. Typical duties may include pre-trip checks, transporting goods between locations, following dispatch instructions, and completing relevant delivery records. The specific vehicle, route, loading duties, and required driving experience should be confirmed with the employer."
   },
   {
     "id": "SG043",
@@ -384,7 +510,10 @@
     "location": "Central Region",
     "salary": "2500-3000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "warehouse",
+    "description": "Combines warehouse support duties with driving tasks for collection or delivery as assigned.",
+    "full_description": "The Warehouse Assistant cum Driver supports both warehouse operations and transportation activities. Work may include receiving and organizing stock, preparing goods for dispatch, loading or unloading items, and driving for assigned collections or deliveries. The employer should confirm the proportion of warehouse and driving work, required licence class, and vehicle type."
   },
   {
     "id": "SG044",
@@ -393,7 +522,10 @@
     "location": "East Region",
     "salary": "3000-4000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "settings",
+    "description": "Monitors and supports process operations in a technical or production environment.",
+    "full_description": "The Process Technician helps operate and monitor equipment or processes in a production or industrial setting. Tasks may include checking operating conditions, recording process information, identifying irregularities, and coordinating routine operational support. The specific process, technical qualifications, safety training, and shift requirements should be confirmed with the employer."
   },
   {
     "id": "SG045",
@@ -402,7 +534,10 @@
     "location": "East Region",
     "salary": "2800-3500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "wrench",
+    "description": "Maintains and services equipment to support reliable and safe operations.",
+    "full_description": "The Equipment Maintenance Technician supports the upkeep of machinery and equipment. Work may include routine inspections, preventive maintenance, troubleshooting, repairing or replacing components, and recording maintenance activities. The employer should confirm the equipment involved, technical skills, certification requirements, and whether shift or on-call work is expected."
   },
   {
     "id": "SG046",
@@ -411,7 +546,10 @@
     "location": "Woodlands",
     "salary": "2400-3500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "wrench",
+    "description": "Performs assembly tasks and helps ensure components are fitted according to work instructions.",
+    "full_description": "The Assembly Technician supports the assembly of products, parts, or equipment by following work instructions and using appropriate tools. Responsibilities may include fitting components, checking assembly quality, identifying defects, and maintaining an organized workstation. The product type, tools, technical experience, and quality standards should be confirmed with the employer."
   },
   {
     "id": "SG047",
@@ -420,7 +558,10 @@
     "location": "Tuas",
     "salary": "2800-3800",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Carries out assigned driving and transportation duties for an industrial services operation.",
+    "full_description": "The Driver supports transportation needs associated with the employer's operations. Duties may include driving an assigned vehicle, completing vehicle checks, transporting materials or personnel as instructed, and following site and road safety procedures. The employer should confirm the vehicle category, licence class, destinations, and any site-specific training."
   },
   {
     "id": "SG048",
@@ -429,7 +570,10 @@
     "location": "Tuas Bay",
     "salary": "4000-5200",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "container",
+    "description": "Moves or repositions containers within an assigned logistics or port facility.",
+    "full_description": "The Container Shifter supports container movement within a logistics or port environment. Depending on the equipment and assignment, work may involve operating designated machinery, positioning containers, following movement instructions, and observing strict site safety procedures. The employer must confirm the equipment used, required licence or certification, and relevant operating experience."
   },
   {
     "id": "SG049",
@@ -438,7 +582,10 @@
     "location": "East Region",
     "salary": "3000-4500",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "wrench",
+    "description": "Inspects, diagnoses, services, and repairs vehicles or automotive components.",
+    "full_description": "The Automotive Technician performs maintenance and repair work on vehicles. Tasks may include inspecting vehicle systems, diagnosing faults, servicing components, carrying out repairs, and checking vehicle performance after work is completed. The vehicle makes, diagnostic tools, technical qualifications, and required experience should be confirmed with the employer."
   },
   {
     "id": "SG050",
@@ -447,6 +594,9 @@
     "location": "Pasir Panjang",
     "salary": "3800-5000",
     "type": "Full-time",
-    "work_permit": null
+    "work_permit": null,
+    "icon": "truck",
+    "description": "Operates a prime mover for container or port-related transportation assignments.",
+    "full_description": "The PSA Prime Mover Driver operates a prime mover for assigned transportation activities in a port or logistics environment. Work may include moving trailers or containers between designated areas, following dispatch instructions, conducting vehicle checks, and complying with site traffic and safety rules. The employer should confirm licence requirements, relevant experience, shift arrangements, and any port access or training conditions."
   }
 ]
