@@ -3,11 +3,11 @@
     "id": "SG001",
     "title": "Warehouse Operator",
     "company": "JOU Warehousing and Logistics (Singapore) Pte. Ltd.",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Tuas North",
       "address": null,
       "postal_code": null
@@ -51,11 +51,11 @@
     "id": "SG002",
     "title": "Recruitment Consultant",
     "company": "Green Employment Pte Ltd",
-    "category": null,
+    "category": "Human Resources & Recruitment",
     "icon": "users",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North-East Region",
       "area": "Serangoon",
       "address": null,
       "postal_code": null
@@ -99,11 +99,11 @@
     "id": "SG003",
     "title": "Business Development Representative",
     "company": "Salesforce",
-    "category": null,
+    "category": "Sales & Business Development",
     "icon": "briefcase",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Central Region",
       "address": null,
       "postal_code": null
@@ -147,11 +147,11 @@
     "id": "SG004",
     "title": "Immigration Case Coordinator",
     "company": "Search Personnel Pte Ltd",
-    "category": null,
-    "icon": "file-check",
+    "category": "Administration & Immigration Services",
+    "icon": "clipboard-list",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Tanjong Pagar",
       "address": null,
       "postal_code": null
@@ -195,11 +195,11 @@
     "id": "SG005",
     "title": "Warehouse Assistant",
     "company": "Wrist Far East (Singapore) Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -243,11 +243,11 @@
     "id": "SG006",
     "title": "Warehouse Assistant / Storekeeper",
     "company": "STAFFKING Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Central Region",
       "address": null,
       "postal_code": null
@@ -291,7 +291,7 @@
     "id": "SG007",
     "title": "Logistics / Warehouse Assistant",
     "company": "STAFFKING Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
@@ -339,11 +339,11 @@
     "id": "SG008",
     "title": "CNC Machinist",
     "company": "Aviation Labour Group Pte Ltd",
-    "category": null,
-    "icon": "settings",
+    "category": "Engineering & Technical",
+    "icon": "wrench",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -387,11 +387,11 @@
     "id": "SG009",
     "title": "Enforcement Officer",
     "company": "Private Advertiser",
-    "category": null,
+    "category": "Security & Enforcement",
     "icon": "shield-check",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North Region",
       "area": "North Region",
       "address": null,
       "postal_code": null
@@ -435,11 +435,11 @@
     "id": "SG010",
     "title": "Admin / HR Assistant",
     "company": "Tah Li Thong Pte. Ltd.",
-    "category": null,
+    "category": "Administration & Immigration Services",
     "icon": "clipboard-list",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Tuas",
       "address": null,
       "postal_code": null
@@ -483,7 +483,7 @@
     "id": "SG011",
     "title": "WSH Coordinator",
     "company": "Service Communication International Pte Ltd",
-    "category": null,
+    "category": "Workplace Safety & Health",
     "icon": "hard-hat",
     "location": {
       "country": "Singapore",
@@ -531,11 +531,11 @@
     "id": "SG012",
     "title": "Warehouse Operator",
     "company": "IEWC Asia Pacific Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North-East Region",
       "area": "Defu Industrial Park",
       "address": null,
       "postal_code": null
@@ -579,11 +579,11 @@
     "id": "SG013",
     "title": "Kitchen Helper",
     "company": "Doran Chicken Pte. Ltd.",
-    "category": null,
+    "category": "Food & Beverage",
     "icon": "utensils",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Somerset",
       "address": null,
       "postal_code": null
@@ -627,11 +627,11 @@
     "id": "SG014",
     "title": "Service Crew / Kitchen Assistant",
     "company": "STAFFKING Pte Ltd",
-    "category": null,
+    "category": "Food & Beverage",
     "icon": "utensils",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Central Region",
       "address": null,
       "postal_code": null
@@ -675,11 +675,11 @@
     "id": "SG015",
     "title": "Kitchen Steward",
     "company": "Red Sea Global Pte. Ltd.",
-    "category": null,
+    "category": "Food & Beverage",
     "icon": "utensils",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Central Region",
       "address": null,
       "postal_code": null
@@ -723,11 +723,11 @@
     "id": "SG016",
     "title": "Kitchen Assistant",
     "company": "NTUC Foodfare Co-operative Ltd",
-    "category": null,
+    "category": "Food & Beverage",
     "icon": "utensils",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North Region",
       "area": "Senoko",
       "address": null,
       "postal_code": null
@@ -771,11 +771,11 @@
     "id": "SG017",
     "title": "Production Assistant",
     "company": "STAFFKING Pte Ltd",
-    "category": null,
+    "category": "Manufacturing & Production",
     "icon": "factory",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -819,11 +819,11 @@
     "id": "SG018",
     "title": "Warehouse Assistant",
     "company": "Taiun (Sin) Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -867,11 +867,11 @@
     "id": "SG019",
     "title": "Warehouse Assistant",
     "company": "Sin Chew Woodpaq Pte. Ltd.",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Tuas",
       "address": null,
       "postal_code": null
@@ -915,11 +915,11 @@
     "id": "SG020",
     "title": "Warehouse Assistant",
     "company": "Private Advertiser",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North Region",
       "area": "North Region",
       "address": null,
       "postal_code": null
@@ -963,11 +963,11 @@
     "id": "SG021",
     "title": "Warehouse Assistant",
     "company": "Wrist Far East (Singapore) Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -1011,11 +1011,11 @@
     "id": "SG022",
     "title": "Warehouse Assistant / Storekeeper",
     "company": "STAFFKING PTE LTD",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Central Region",
       "address": null,
       "postal_code": null
@@ -1059,11 +1059,11 @@
     "id": "SG023",
     "title": "Warehouse Jobs",
     "company": "CGP Personnel",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -1107,11 +1107,11 @@
     "id": "SG024",
     "title": "Warehouse Operator",
     "company": "LF Logistics Services Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Joo Koon",
       "address": null,
       "postal_code": null
@@ -1155,11 +1155,11 @@
     "id": "SG025",
     "title": "Warehouse Assistant",
     "company": "Corlison Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Boon Lay",
       "address": null,
       "postal_code": null
@@ -1203,11 +1203,11 @@
     "id": "SG026",
     "title": "Warehouse Assistant",
     "company": "Talent First Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -1251,11 +1251,11 @@
     "id": "SG027",
     "title": "Warehouse Operator",
     "company": "People Profilers Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Clementi",
       "address": null,
       "postal_code": null
@@ -1299,11 +1299,11 @@
     "id": "SG028",
     "title": "Aerospace Warehouse Assistant",
     "company": "MCI Career Services Pte Ltd",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -1347,11 +1347,11 @@
     "id": "SG029",
     "title": "Warehouse Operator",
     "company": "JOU Warehousing and Logistics",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Tuas North",
       "address": null,
       "postal_code": null
@@ -1395,11 +1395,11 @@
     "id": "SG030",
     "title": "Warehouse Picker & Packer",
     "company": "RecruitFirst Pte Ltd",
-    "category": null,
-    "icon": "package-check",
+    "category": "Logistics & Warehousing",
+    "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -1443,11 +1443,11 @@
     "id": "SG031",
     "title": "Warehouse Assistant",
     "company": "Private Advertiser",
-    "category": null,
+    "category": "Logistics & Warehousing",
     "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Kampong Ubi",
       "address": null,
       "postal_code": null
@@ -1491,11 +1491,11 @@
     "id": "SG032",
     "title": "Store Specialist (Warehouse)",
     "company": "PERSOL",
-    "category": null,
-    "icon": "boxes",
+    "category": "Logistics & Warehousing",
+    "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Penjuru Crescent",
       "address": null,
       "postal_code": null
@@ -1539,11 +1539,11 @@
     "id": "SG033",
     "title": "Production Assistant",
     "company": "STAFFKING PTE LTD",
-    "category": null,
+    "category": "Manufacturing & Production",
     "icon": "factory",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -1587,11 +1587,11 @@
     "id": "SG034",
     "title": "Full-Time Delivery Driver",
     "company": "STAR MANPOWER SUPPLY",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -1635,11 +1635,11 @@
     "id": "SG035",
     "title": "Class 3 / 4 Driver",
     "company": "MCI Career Services Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North Region",
       "area": "North Region",
       "address": null,
       "postal_code": null
@@ -1683,11 +1683,11 @@
     "id": "SG036",
     "title": "Driver (Class 3)",
     "company": "WSH Experts Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "Tampines North",
       "address": null,
       "postal_code": null
@@ -1731,11 +1731,11 @@
     "id": "SG037",
     "title": "Class 4 Driver",
     "company": "SANKYU Singapore Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Clementi Central",
       "address": null,
       "postal_code": null
@@ -1779,11 +1779,11 @@
     "id": "SG038",
     "title": "Lorry Driver Class 3",
     "company": "GKE MARQUIS PTE LTD",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -1827,11 +1827,11 @@
     "id": "SG039",
     "title": "Class 3 Driver",
     "company": "J&T Express Singapore Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Jurong East",
       "address": null,
       "postal_code": null
@@ -1875,11 +1875,11 @@
     "id": "SG040",
     "title": "Class 4 Driver",
     "company": "The Supreme HR Advisory Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "Changi",
       "address": null,
       "postal_code": null
@@ -1923,11 +1923,11 @@
     "id": "SG041",
     "title": "Class 3 Delivery Driver",
     "company": "Private Advertiser",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Clementi",
       "address": null,
       "postal_code": null
@@ -1971,11 +1971,11 @@
     "id": "SG042",
     "title": "Class 4 Driver",
     "company": "Masindo Logistic Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "West Region",
       "address": null,
       "postal_code": null
@@ -2019,11 +2019,11 @@
     "id": "SG043",
     "title": "Warehouse Assistant cum Driver",
     "company": "Search Personnel Pte Ltd",
-    "category": null,
-    "icon": "warehouse",
+    "category": "Logistics & Warehousing",
+    "icon": "package",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Central Region",
       "address": null,
       "postal_code": null
@@ -2067,11 +2067,11 @@
     "id": "SG044",
     "title": "Process Technician",
     "company": "MCI Career Services Pte Ltd",
-    "category": null,
-    "icon": "settings",
+    "category": "Engineering & Technical",
+    "icon": "wrench",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -2115,11 +2115,11 @@
     "id": "SG045",
     "title": "Equipment Maintenance Technician",
     "company": "MTC Consulting Pte Ltd",
-    "category": null,
+    "category": "Engineering & Technical",
     "icon": "wrench",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -2163,11 +2163,11 @@
     "id": "SG046",
     "title": "Assembly Technician",
     "company": "RecruitFirst Pte Ltd",
-    "category": null,
+    "category": "Engineering & Technical",
     "icon": "wrench",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "North Region",
       "area": "Woodlands",
       "address": null,
       "postal_code": null
@@ -2211,11 +2211,11 @@
     "id": "SG047",
     "title": "Driver",
     "company": "Dialog Plant Services Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Tuas",
       "address": null,
       "postal_code": null
@@ -2259,11 +2259,11 @@
     "id": "SG048",
     "title": "Container Shifter",
     "company": "SANKYU Singapore Pte Ltd",
-    "category": null,
-    "icon": "container",
+    "category": "Transportation & Port Operations",
+    "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "West Region",
       "area": "Tuas Bay",
       "address": null,
       "postal_code": null
@@ -2307,11 +2307,11 @@
     "id": "SG049",
     "title": "Automotive Technician",
     "company": "Corestaff Pte Ltd",
-    "category": null,
+    "category": "Engineering & Technical",
     "icon": "wrench",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "East Region",
       "area": "East Region",
       "address": null,
       "postal_code": null
@@ -2355,11 +2355,11 @@
     "id": "SG050",
     "title": "PSA Prime Mover Driver",
     "company": "HT Ports Services Pte Ltd",
-    "category": null,
+    "category": "Transportation & Port Operations",
     "icon": "truck",
     "location": {
       "country": "Singapore",
-      "region": null,
+      "region": "Central Region",
       "area": "Pasir Panjang",
       "address": null,
       "postal_code": null
