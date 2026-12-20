@@ -16,7 +16,7 @@
       "min": 1800,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -77,7 +77,7 @@
       "min": 3000,
       "max": 4400,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -194,7 +194,7 @@
       "min": 3000,
       "max": 4000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -255,7 +255,7 @@
       "min": 1900,
       "max": 2200,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -316,7 +316,7 @@
       "min": 2200,
       "max": 3000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -377,7 +377,7 @@
       "min": 2200,
       "max": 2600,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -438,7 +438,7 @@
       "min": 2000,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -499,7 +499,7 @@
       "min": 2500,
       "max": 2700,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -621,7 +621,7 @@
       "min": 3000,
       "max": 3500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -682,7 +682,7 @@
       "min": 2400,
       "max": 2900,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -743,7 +743,7 @@
       "min": 2300,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -804,7 +804,7 @@
       "min": 2400,
       "max": 3300,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -874,7 +874,7 @@
       "min": 2500,
       "max": 2900,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -935,7 +935,7 @@
       "min": 2500,
       "max": 2800,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1005,7 +1005,7 @@
       "min": 2000,
       "max": 3000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1066,7 +1066,7 @@
       "min": 2200,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1127,7 +1127,7 @@
       "min": 2500,
       "max": 3600,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1188,7 +1188,7 @@
       "min": 1900,
       "max": 2400,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1249,7 +1249,7 @@
       "min": 1900,
       "max": 2200,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1310,7 +1310,7 @@
       "min": 2200,
       "max": 3000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1371,7 +1371,7 @@
       "min": 2200,
       "max": 3300,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1432,7 +1432,7 @@
       "min": 1900,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1493,7 +1493,7 @@
       "min": 2000,
       "max": 2400,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1554,7 +1554,7 @@
       "min": 2500,
       "max": 3700,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1615,7 +1615,7 @@
       "min": 1800,
       "max": 2400,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1676,7 +1676,7 @@
       "min": 2600,
       "max": 3800,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1737,7 +1737,7 @@
       "min": 1800,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1798,7 +1798,7 @@
       "min": 2600,
       "max": 3600,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1859,7 +1859,7 @@
       "min": 2300,
       "max": 2300,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1920,7 +1920,7 @@
       "min": 2000,
       "max": 2500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -1981,7 +1981,7 @@
       "min": 2000,
       "max": 3000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2042,7 +2042,7 @@
       "min": 3500,
       "max": 4000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2103,7 +2103,7 @@
       "min": 2800,
       "max": 3300,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2164,7 +2164,7 @@
       "min": 2300,
       "max": 2300,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2225,7 +2225,7 @@
       "min": 2400,
       "max": 3600,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2281,7 +2281,7 @@
       "min": 1800,
       "max": 2400,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2342,7 +2342,7 @@
       "min": 2500,
       "max": 3500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2403,7 +2403,7 @@
       "min": 3200,
       "max": 3700,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2459,7 +2459,7 @@
       "min": 2400,
       "max": 2600,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2520,7 +2520,7 @@
       "min": 3500,
       "max": 5000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2576,7 +2576,7 @@
       "min": 2500,
       "max": 3000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2637,7 +2637,7 @@
       "min": 3000,
       "max": 4000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2693,7 +2693,7 @@
       "min": 2800,
       "max": 3500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2754,7 +2754,7 @@
       "min": 2400,
       "max": 3500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2815,7 +2815,7 @@
       "min": 2800,
       "max": 3800,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2876,7 +2876,7 @@
       "min": 4000,
       "max": 5200,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2932,7 +2932,7 @@
       "min": 3000,
       "max": 4500,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
@@ -2988,7 +2988,7 @@
       "min": 3800,
       "max": 5000,
       "currency": "SGD",
-      "period": null,
+      "period": "monthly",
       "negotiable": null
     },
     "employment": {
