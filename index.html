@@ -708,7 +708,6 @@
       }
     }
 
-    updateSortSheet();
     $("#brandIcon").innerHTML = iconMarkup("briefcase");
     $("#searchIcon").innerHTML = iconMarkup("search");
     $("#refreshButton").innerHTML = iconMarkup("refresh");
@@ -728,6 +727,7 @@
       $("#sortButtonLabel").textContent = sortLabels[state.sort] || sortLabels.default;
       document.querySelectorAll("[data-sort]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.sort === state.sort)));
     }
+    updateSortSheet();
     function closeSortSheet() {
       $("#sortSheet").classList.add("hidden");
       $("#sortButton").setAttribute("aria-expanded", "false");
