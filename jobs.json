@@ -46,11 +46,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -100,11 +102,13 @@
       "Relevant skill: Record keeping."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -154,11 +158,13 @@
       "Relevant skill: CRM and pipeline record keeping."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -208,11 +214,13 @@
       "Relevant skill: Time management."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -262,11 +270,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -316,11 +326,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -370,11 +382,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -425,10 +439,12 @@
     ],
     "work_authorization": {
       "work_permit": true,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": true,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -478,11 +494,13 @@
       "Relevant skill: Procedure compliance."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -532,11 +550,13 @@
       "Relevant skill: Attention to detail."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -586,11 +606,13 @@
       "Relevant skill: Attention to detail."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -640,11 +662,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -694,11 +718,13 @@
       "Relevant skill: Time management."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -748,11 +774,13 @@
       "Relevant skill: Time management."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -802,11 +830,13 @@
       "Relevant skill: Time management."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -856,11 +886,13 @@
       "Relevant skill: Time management."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -910,11 +942,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -964,11 +998,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1018,11 +1054,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1072,11 +1110,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1126,11 +1166,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1180,11 +1222,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1234,11 +1278,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1288,11 +1334,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1342,11 +1390,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1396,11 +1446,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1450,11 +1502,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1504,11 +1558,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1558,11 +1614,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1612,11 +1670,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1666,11 +1726,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1720,11 +1782,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1774,11 +1838,13 @@
       "Relevant skill: Workplace safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1828,11 +1894,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1882,11 +1950,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1936,11 +2006,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -1990,11 +2062,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2044,11 +2118,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2098,11 +2174,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2152,11 +2230,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2206,11 +2286,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2260,11 +2342,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2314,11 +2398,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2368,11 +2454,13 @@
       "Relevant skill: Safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2422,11 +2510,13 @@
       "Relevant skill: Safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2476,11 +2566,13 @@
       "Relevant skill: Safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2530,11 +2622,13 @@
       "Relevant skill: Delivery documentation and communication."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": false,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2584,11 +2678,13 @@
       "Relevant skill: Situational awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2638,11 +2734,13 @@
       "Relevant skill: Safety awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": false,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   },
   {
@@ -2692,11 +2790,13 @@
       "Relevant skill: Situational awareness."
     ],
     "work_authorization": {
-      "work_permit": null,
-      "s_pass": null,
-      "employment_pass": null,
-      "visa_sponsorship": null,
-      "eligible_nationalities": []
+      "work_permit": true,
+      "s_pass": true,
+      "employment_pass": false,
+      "visa_sponsorship": false,
+      "eligible_nationalities": [
+        "Not specified by employer"
+      ]
     }
   }
 ]
