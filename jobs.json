@@ -10,7 +10,13 @@
       "region": "West Region",
       "area": "Tuas North",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3275,
+        "longitude": 103.642,
+        "precision": "area",
+        "source": "https://www.onemap.gov.sg/"
+      }
     },
     "salary": {
       "min": 1800,
@@ -73,7 +79,13 @@
       "region": "North-East Region",
       "area": "Serangoon",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3652,
+        "longitude": 103.86782,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 3000,
@@ -131,7 +143,13 @@
       "region": "Central Region",
       "area": "Central Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30056,
+        "longitude": 103.82167,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Central_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 70000,
@@ -194,7 +212,13 @@
       "region": "Central Region",
       "area": "Tanjong Pagar",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.276,
+        "longitude": 103.846,
+        "precision": "area",
+        "source": "https://www.weather.gov.sg/wp-content/uploads/2016/02/Annual-Climatological-Report-2015.pdf"
+      }
     },
     "salary": {
       "min": 3000,
@@ -257,7 +281,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 1900,
@@ -320,7 +350,13 @@
       "region": "Central Region",
       "area": "Central Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30056,
+        "longitude": 103.82167,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Central_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2200,
@@ -383,7 +419,13 @@
       "region": null,
       "area": "Singapore",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3521,
+        "longitude": 103.8198,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2200,
@@ -446,7 +488,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2000,
@@ -509,7 +557,13 @@
       "region": "North Region",
       "area": "North Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.418,
+        "longitude": 103.818,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2500,
@@ -572,7 +626,13 @@
       "region": "West Region",
       "area": "Tuas",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.31667,
+        "longitude": 103.65,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Tuas"
+      }
     },
     "salary": {
       "min": 2000,
@@ -635,7 +695,13 @@
       "region": "North-East Region",
       "area": "Upper Paya Lebar",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34841,
+        "longitude": 103.88757,
+        "precision": "area",
+        "source": "https://www.researchgate.net/publication/266391899_A_GAZETTEER_OF_THE_SINGAPORE_LOCALITY_NAMES_OF_THE_COLLECTIONS_OF_THE_HERBARIUM_SINGAPORE_BOTANIC_GARDENS"
+      }
     },
     "salary": {
       "min": 3000,
@@ -698,7 +764,13 @@
       "region": "North-East Region",
       "area": "Defu Industrial Park",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3580556,
+        "longitude": 103.9052778,
+        "precision": "area",
+        "source": "https://www.geonames.org/"
+      }
     },
     "salary": {
       "min": 2400,
@@ -761,7 +833,13 @@
       "region": "Central Region",
       "area": "Somerset",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3004,
+        "longitude": 103.8372,
+        "precision": "area",
+        "source": "https://www.weather.gov.sg/wp-content/uploads/2016/02/Annual-Climatological-Report-2015.pdf"
+      }
     },
     "salary": {
       "min": 2300,
@@ -824,7 +902,13 @@
       "region": "Central Region",
       "area": "Central Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30056,
+        "longitude": 103.82167,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Central_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2400,
@@ -896,7 +980,13 @@
       "region": "Central Region",
       "area": "Central Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30056,
+        "longitude": 103.82167,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Central_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2500,
@@ -959,7 +1049,13 @@
       "region": "North Region",
       "area": "Senoko",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.461,
+        "longitude": 103.805,
+        "precision": "area",
+        "source": "https://www.onemap.gov.sg/"
+      }
     },
     "salary": {
       "min": 2500,
@@ -1031,7 +1127,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2000,
@@ -1094,7 +1196,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 2200,
@@ -1157,7 +1265,13 @@
       "region": "West Region",
       "area": "Tuas",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.31667,
+        "longitude": 103.65,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Tuas"
+      }
     },
     "salary": {
       "min": 2500,
@@ -1220,7 +1334,13 @@
       "region": "North Region",
       "area": "North Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.418,
+        "longitude": 103.818,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 1900,
@@ -1283,7 +1403,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 1900,
@@ -1346,7 +1472,13 @@
       "region": "Central Region",
       "area": "Central Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30056,
+        "longitude": 103.82167,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Central_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2200,
@@ -1409,7 +1541,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2200,
@@ -1472,7 +1610,13 @@
       "region": "West Region",
       "area": "Joo Koon",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.32774,
+        "longitude": 103.67849,
+        "precision": "area",
+        "source": "https://data.gov.sg/datasets?page=5&resultId=d_3ebc4424254906fb51e6b34916df10a9&topics=housing"
+      }
     },
     "salary": {
       "min": 1900,
@@ -1535,7 +1679,13 @@
       "region": "West Region",
       "area": "Boon Lay",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3459139,
+        "longitude": 103.711625,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Boon_Lay"
+      }
     },
     "salary": {
       "min": 2000,
@@ -1598,7 +1748,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 2500,
@@ -1661,7 +1817,13 @@
       "region": "West Region",
       "area": "Clementi",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3176,
+        "longitude": 103.76075,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 1800,
@@ -1724,7 +1886,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2600,
@@ -1787,7 +1955,13 @@
       "region": "West Region",
       "area": "Tuas North",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3275,
+        "longitude": 103.642,
+        "precision": "area",
+        "source": "https://www.onemap.gov.sg/"
+      }
     },
     "salary": {
       "min": 1800,
@@ -1850,7 +2024,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 2600,
@@ -1913,7 +2093,13 @@
       "region": "Central Region",
       "area": "Kampong Ubi",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.329,
+        "longitude": 103.89,
+        "precision": "area",
+        "source": "https://www.onemap.gov.sg/"
+      }
     },
     "salary": {
       "min": 2300,
@@ -1976,7 +2162,13 @@
       "region": "West Region",
       "area": "Penjuru Crescent",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30383,
+        "longitude": 103.74036,
+        "precision": "area",
+        "source": "https://mapcarta.com/N13348031234"
+      }
     },
     "salary": {
       "min": 2000,
@@ -2039,7 +2231,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2000,
@@ -2102,7 +2300,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 3500,
@@ -2165,7 +2369,13 @@
       "region": "North Region",
       "area": "North Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.418,
+        "longitude": 103.818,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2800,
@@ -2228,7 +2438,13 @@
       "region": "East Region",
       "area": "Tampines North",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3673761,
+        "longitude": 103.93827,
+        "precision": "area",
+        "source": "https://data.gov.sg/datasets?resultId=d_a5047ce23e02c5ca3aa56199d7d3eb59&sort=updatedAt"
+      }
     },
     "salary": {
       "min": 2300,
@@ -2291,7 +2507,13 @@
       "region": "West Region",
       "area": "Clementi Central",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3176,
+        "longitude": 103.76075,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2400,
@@ -2349,7 +2571,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 1800,
@@ -2412,7 +2640,13 @@
       "region": "West Region",
       "area": "Jurong East",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.32389,
+        "longitude": 103.73651,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2500,
@@ -2475,7 +2709,13 @@
       "region": "East Region",
       "area": "Changi",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.35081,
+        "longitude": 103.99782,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 3200,
@@ -2533,7 +2773,13 @@
       "region": "West Region",
       "area": "Clementi",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3176,
+        "longitude": 103.76075,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2400,
@@ -2596,7 +2842,13 @@
       "region": "West Region",
       "area": "West Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.34,
+        "longitude": 103.7,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Jurong"
+      }
     },
     "salary": {
       "min": 3500,
@@ -2654,7 +2906,13 @@
       "region": "Central Region",
       "area": "Central Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.30056,
+        "longitude": 103.82167,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Central_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2500,
@@ -2717,7 +2975,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 3000,
@@ -2775,7 +3039,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 2800,
@@ -2838,7 +3108,13 @@
       "region": "North Region",
       "area": "Woodlands",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.44068,
+        "longitude": 103.7877,
+        "precision": "area",
+        "source": "https://openadmindata.org/sg/planning_areas/"
+      }
     },
     "salary": {
       "min": 2400,
@@ -2901,7 +3177,13 @@
       "region": "West Region",
       "area": "Tuas",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.31667,
+        "longitude": 103.65,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/Tuas"
+      }
     },
     "salary": {
       "min": 2800,
@@ -2964,7 +3246,13 @@
       "region": "West Region",
       "area": "Tuas Bay",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.289,
+        "longitude": 103.635,
+        "precision": "area",
+        "source": "https://www.onemap.gov.sg/"
+      }
     },
     "salary": {
       "min": 4000,
@@ -3022,7 +3310,13 @@
       "region": "East Region",
       "area": "East Region",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.3495917,
+        "longitude": 103.9567889,
+        "precision": "area",
+        "source": "https://en.wikipedia.org/wiki/East_Region,_Singapore"
+      }
     },
     "salary": {
       "min": 3000,
@@ -3080,7 +3374,13 @@
       "region": "Central Region",
       "area": "Pasir Panjang",
       "address": null,
-      "postal_code": null
+      "postal_code": null,
+      "coordinates": {
+        "latitude": 1.29497,
+        "longitude": 103.78517,
+        "precision": "area",
+        "source": "https://www.researchgate.net/publication/266391899_A_GAZETTEER_OF_THE_SINGAPORE_LOCALITY_NAMES_OF_THE_COLLECTIONS_OF_THE_HERBARIUM_SINGAPORE_BOTANIC_GARDENS"
+      }
     },
     "salary": {
       "min": 3800,
