@@ -1048,13 +1048,14 @@
       "country": "Singapore",
       "region": "North Region",
       "area": "Senoko",
-      "address": null,
-      "postal_code": null,
+      "address": "10 Senoko Way, Senoko Industrial Estate",
+      "postal_code": "758031",
       "coordinates": {
-        "latitude": 1.461,
-        "longitude": 103.805,
-        "precision": "area",
-        "source": "https://www.onemap.gov.sg/"
+        "latitude": 1.465866,
+        "longitude": 103.810757,
+        "precision": "building",
+        "source": "https://www.sgpostalcode.com/postal/758031",
+        "verified": true
       }
     },
     "salary": {
@@ -1264,13 +1265,14 @@
       "country": "Singapore",
       "region": "West Region",
       "area": "Tuas",
-      "address": null,
-      "postal_code": null,
+      "address": "60 Tuas Avenue 11",
+      "postal_code": "639106",
       "coordinates": {
-        "latitude": 1.31667,
-        "longitude": 103.65,
+        "latitude": 1.3275,
+        "longitude": 103.642,
         "precision": "area",
-        "source": "https://en.wikipedia.org/wiki/Tuas"
+        "source": "https://www.sgpbusiness.com/places/street/TUAS-AVENUE-11/639106",
+        "verified": false
       }
     },
     "salary": {
@@ -3373,13 +3375,14 @@
       "country": "Singapore",
       "region": "Central Region",
       "area": "Pasir Panjang",
-      "address": null,
+      "address": "Pasir Panjang Terminal, Singapore",
       "postal_code": null,
       "coordinates": {
-        "latitude": 1.29497,
-        "longitude": 103.78517,
-        "precision": "area",
-        "source": "https://www.researchgate.net/publication/266391899_A_GAZETTEER_OF_THE_SINGAPORE_LOCALITY_NAMES_OF_THE_COLLECTIONS_OF_THE_HERBARIUM_SINGAPORE_BOTANIC_GARDENS"
+        "latitude": 1.283333,
+        "longitude": 103.776667,
+        "precision": "terminal",
+        "source": "https://waykite.com/view/facilities/SGSINPSAPPT",
+        "verified": true
       }
     },
     "salary": {
