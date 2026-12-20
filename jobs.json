@@ -1,0 +1,452 @@
+[
+  {
+    "id": "SG001",
+    "title": "Warehouse Operator",
+    "company": "JOU Warehousing and Logistics (Singapore) Pte. Ltd.",
+    "location": "Tuas North",
+    "salary": "1800-2500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG002",
+    "title": "Recruitment Consultant",
+    "company": "Green Employment Pte Ltd",
+    "location": "Serangoon",
+    "salary": "3000-4400",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG003",
+    "title": "Business Development Representative",
+    "company": "Salesforce",
+    "location": "Central Region",
+    "salary": null,
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG004",
+    "title": "Immigration Case Coordinator",
+    "company": "Search Personnel Pte Ltd",
+    "location": "Tanjong Pagar",
+    "salary": "3000-4000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG005",
+    "title": "Warehouse Assistant",
+    "company": "Wrist Far East (Singapore) Pte Ltd",
+    "location": "West Region",
+    "salary": "1900-2200",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG006",
+    "title": "Warehouse Assistant / Storekeeper",
+    "company": "STAFFKING Pte Ltd",
+    "location": "Central Region",
+    "salary": "2200-3000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG007",
+    "title": "Logistics / Warehouse Assistant",
+    "company": "STAFFKING Pte Ltd",
+    "location": "Singapore",
+    "salary": "2200-2600",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG008",
+    "title": "CNC Machinist",
+    "company": "Aviation Labour Group Pte Ltd",
+    "location": "East Region",
+    "salary": "2000-2500",
+    "type": "Contract",
+    "work_permit": true
+  },
+  {
+    "id": "SG009",
+    "title": "Enforcement Officer",
+    "company": "Private Advertiser",
+    "location": "North Region",
+    "salary": "2500-2700",
+    "type": "Full-time",
+    "work_permit": true
+  },
+  {
+    "id": "SG010",
+    "title": "Admin / HR Assistant",
+    "company": "Tah Li Thong Pte. Ltd.",
+    "location": "Tuas",
+    "salary": null,
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG011",
+    "title": "WSH Coordinator",
+    "company": "Service Communication International Pte Ltd",
+    "location": "Upper Paya Lebar",
+    "salary": "3000-3500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG012",
+    "title": "Warehouse Operator",
+    "company": "IEWC Asia Pacific Pte Ltd",
+    "location": "Defu Industrial Park",
+    "salary": "2400-2900",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG013",
+    "title": "Kitchen Helper",
+    "company": "Doran Chicken Pte. Ltd.",
+    "location": "Somerset",
+    "salary": "2300-2500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG014",
+    "title": "Service Crew / Kitchen Assistant",
+    "company": "STAFFKING Pte Ltd",
+    "location": "Central Region",
+    "salary": "2400-3300",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG015",
+    "title": "Kitchen Steward",
+    "company": "Red Sea Global Pte. Ltd.",
+    "location": "Central Region",
+    "salary": "2500-2900",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG016",
+    "title": "Kitchen Assistant",
+    "company": "NTUC Foodfare Co-operative Ltd",
+    "location": "Senoko",
+    "salary": "2500-2800",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG017",
+    "title": "Production Assistant",
+    "company": "STAFFKING Pte Ltd",
+    "location": "East Region",
+    "salary": "2000-3000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG018",
+    "title": "Warehouse Assistant",
+    "company": "Taiun (Sin) Pte Ltd",
+    "location": "West Region",
+    "salary": "2200-2500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG019",
+    "title": "Warehouse Assistant",
+    "company": "Sin Chew Woodpaq Pte. Ltd.",
+    "location": "Tuas",
+    "salary": "2500-3600",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG020",
+    "title": "Warehouse Assistant",
+    "company": "Private Advertiser",
+    "location": "North Region",
+    "salary": "1900-2400",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG021",
+    "title": "Warehouse Assistant",
+    "company": "Wrist Far East (Singapore) Pte Ltd",
+    "location": "West Region",
+    "salary": "1900-2200",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG022",
+    "title": "Warehouse Assistant / Storekeeper",
+    "company": "STAFFKING PTE LTD",
+    "location": "Central Region",
+    "salary": "2200-3000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG023",
+    "title": "Warehouse Jobs",
+    "company": "CGP Personnel",
+    "location": "East Region",
+    "salary": "2200-3300",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG024",
+    "title": "Warehouse Operator",
+    "company": "LF Logistics Services Pte Ltd",
+    "location": "Joo Koon",
+    "salary": "1900-2500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG025",
+    "title": "Warehouse Assistant",
+    "company": "Corlison Pte Ltd",
+    "location": "Boon Lay",
+    "salary": "2000-2400",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG026",
+    "title": "Warehouse Assistant",
+    "company": "Talent First Pte Ltd",
+    "location": "West Region",
+    "salary": "2500-3700",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG027",
+    "title": "Warehouse Operator",
+    "company": "People Profilers Pte Ltd",
+    "location": "Clementi",
+    "salary": "1800-2400",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG028",
+    "title": "Aerospace Warehouse Assistant",
+    "company": "MCI Career Services Pte Ltd",
+    "location": "East Region",
+    "salary": "2600-3800",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG029",
+    "title": "Warehouse Operator",
+    "company": "JOU Warehousing and Logistics",
+    "location": "Tuas North",
+    "salary": "1800-2500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG030",
+    "title": "Warehouse Picker & Packer",
+    "company": "RecruitFirst Pte Ltd",
+    "location": "West Region",
+    "salary": "2600-3600",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG031",
+    "title": "Warehouse Assistant",
+    "company": "Private Advertiser",
+    "location": "Kampong Ubi",
+    "salary": "2300",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG032",
+    "title": "Store Specialist (Warehouse)",
+    "company": "PERSOL",
+    "location": "Penjuru Crescent",
+    "salary": "2000-2500",
+    "type": "Contract/Temp",
+    "work_permit": null
+  },
+  {
+    "id": "SG033",
+    "title": "Production Assistant",
+    "company": "STAFFKING PTE LTD",
+    "location": "East Region",
+    "salary": "2000-3000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG034",
+    "title": "Full-Time Delivery Driver",
+    "company": "STAR MANPOWER SUPPLY",
+    "location": "East Region",
+    "salary": "3500-4000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG035",
+    "title": "Class 3 / 4 Driver",
+    "company": "MCI Career Services Pte Ltd",
+    "location": "North Region",
+    "salary": "2800-3300",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG036",
+    "title": "Driver (Class 3)",
+    "company": "WSH Experts Pte Ltd",
+    "location": "Tampines North",
+    "salary": "2300",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG037",
+    "title": "Class 4 Driver",
+    "company": "SANKYU Singapore Pte Ltd",
+    "location": "Clementi Central",
+    "salary": "2400-3600",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG038",
+    "title": "Lorry Driver Class 3",
+    "company": "GKE MARQUIS PTE LTD",
+    "location": "West Region",
+    "salary": "1800-2400",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG039",
+    "title": "Class 3 Driver",
+    "company": "J&T Express Singapore Pte Ltd",
+    "location": "Jurong East",
+    "salary": "2500-3500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG040",
+    "title": "Class 4 Driver",
+    "company": "The Supreme HR Advisory Pte Ltd",
+    "location": "Changi",
+    "salary": "3200-3700",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG041",
+    "title": "Class 3 Delivery Driver",
+    "company": "Private Advertiser",
+    "location": "Clementi",
+    "salary": "2400-2600",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG042",
+    "title": "Class 4 Driver",
+    "company": "Masindo Logistic Pte Ltd",
+    "location": "West Region",
+    "salary": "3500-5000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG043",
+    "title": "Warehouse Assistant cum Driver",
+    "company": "Search Personnel Pte Ltd",
+    "location": "Central Region",
+    "salary": "2500-3000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG044",
+    "title": "Process Technician",
+    "company": "MCI Career Services Pte Ltd",
+    "location": "East Region",
+    "salary": "3000-4000",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG045",
+    "title": "Equipment Maintenance Technician",
+    "company": "MTC Consulting Pte Ltd",
+    "location": "East Region",
+    "salary": "2800-3500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG046",
+    "title": "Assembly Technician",
+    "company": "RecruitFirst Pte Ltd",
+    "location": "Woodlands",
+    "salary": "2400-3500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG047",
+    "title": "Driver",
+    "company": "Dialog Plant Services Pte Ltd",
+    "location": "Tuas",
+    "salary": "2800-3800",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG048",
+    "title": "Container Shifter",
+    "company": "SANKYU Singapore Pte Ltd",
+    "location": "Tuas Bay",
+    "salary": "4000-5200",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG049",
+    "title": "Automotive Technician",
+    "company": "Corestaff Pte Ltd",
+    "location": "East Region",
+    "salary": "3000-4500",
+    "type": "Full-time",
+    "work_permit": null
+  },
+  {
+    "id": "SG050",
+    "title": "PSA Prime Mover Driver",
+    "company": "HT Ports Services Pte Ltd",
+    "location": "Pasir Panjang",
+    "salary": "3800-5000",
+    "type": "Full-time",
+    "work_permit": null
+  }
+]
