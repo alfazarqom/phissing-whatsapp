@@ -27,9 +27,24 @@
     },
     "description": "Supports warehouse operations by handling incoming goods, organizing stock, and preparing items for storage or dispatch.",
     "full_description": "The Warehouse Operator supports the day-to-day movement and organization of goods within a warehouse. Typical work in this occupation can include receiving deliveries, checking and arranging stock, preparing items for dispatch, and keeping work areas orderly. Exact duties, equipment requirements, and shift arrangements should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -66,9 +81,24 @@
     },
     "description": "Supports recruitment activities by coordinating candidates, vacancies, and hiring communication.",
     "full_description": "The Recruitment Consultant works with employers and job candidates during the hiring process. The role may involve understanding vacancy requirements, sourcing and screening applicants, arranging interviews, communicating with candidates and clients, and following up on recruitment progress. Specific targets, industry coverage, and experience requirements should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Source and identify candidates for client vacancies.",
+      "Typical duty: Review applications and conduct initial candidate screening.",
+      "Typical duty: Coordinate interviews and communicate recruitment updates.",
+      "Typical duty: Maintain candidate records and follow up with clients."
+    ],
+    "qualifications": [
+      "Suggested qualification: Communicate professionally with candidates and clients.",
+      "Suggested qualification: Organize multiple vacancies and follow-ups.",
+      "Suggested qualification: Recruitment or customer-facing experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Candidate sourcing and screening.",
+      "Relevant skill: Interview coordination.",
+      "Relevant skill: Client communication.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Record keeping."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -105,9 +135,24 @@
     },
     "description": "Supports business development by identifying prospects and helping progress customer opportunities.",
     "full_description": "The Business Development Representative helps build business opportunities by researching potential customers, initiating contact, understanding business needs, and supporting the sales pipeline. The role may include prospect outreach, lead qualification, coordinating meetings, maintaining customer information, and working with sales colleagues. Product scope, targets, and territory should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Research prospective customers and identify business opportunities.",
+      "Typical duty: Contact prospects and understand their business needs.",
+      "Typical duty: Qualify leads and arrange meetings for the sales team.",
+      "Typical duty: Maintain prospect records and update sales pipeline information."
+    ],
+    "qualifications": [
+      "Suggested qualification: Communicate clearly with business customers.",
+      "Suggested qualification: Be comfortable with prospect outreach and follow-up.",
+      "Suggested qualification: Sales or business development experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Prospecting and lead qualification.",
+      "Relevant skill: Business communication.",
+      "Relevant skill: Customer relationship building.",
+      "Relevant skill: Research and information gathering.",
+      "Relevant skill: CRM and pipeline record keeping."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -144,9 +189,24 @@
     },
     "description": "Coordinates immigration case administration and supports the preparation and tracking of case documents.",
     "full_description": "The Immigration Case Coordinator supports the administration of immigration-related cases. Work may include collecting and checking supporting documents, tracking case progress, coordinating appointments or information requests, communicating with relevant parties, and maintaining accurate records. The exact case types, regulatory responsibilities, and required qualifications should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Coordinate the collection and checking of immigration-related documents.",
+      "Typical duty: Track case progress and maintain accurate client records.",
+      "Typical duty: Arrange appointments and communicate document requirements.",
+      "Typical duty: Follow internal procedures and escalate case questions to authorized personnel."
+    ],
+    "qualifications": [
+      "Suggested qualification: Handle personal documents accurately and confidentially.",
+      "Suggested qualification: Communicate clearly with clients and internal teams.",
+      "Suggested qualification: Relevant administrative or case-coordination experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Document checking and filing.",
+      "Relevant skill: Case tracking and coordination.",
+      "Relevant skill: Client communication.",
+      "Relevant skill: Data accuracy and confidentiality.",
+      "Relevant skill: Time management."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -183,9 +243,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -222,9 +297,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -261,9 +351,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -300,9 +405,24 @@
     },
     "description": "Operates CNC machinery to produce machined components according to job specifications.",
     "full_description": "The CNC Machinist operates computer numerical control machinery to manufacture or process components. Typical responsibilities may include preparing machines and materials, loading programs, monitoring machining operations, checking finished parts against specifications, and maintaining a safe and orderly work area. Machine types, programming skills, tolerances, and shift requirements should be verified with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Operate, inspect, assemble, or maintain equipment relevant to the role.",
+      "Typical duty: Identify and report equipment faults or production issues.",
+      "Typical duty: Carry out routine checks and record completed work.",
+      "Typical duty: Follow technical instructions and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Have relevant technical knowledge or be willing to learn role-specific procedures.",
+      "Suggested qualification: Use tools and equipment only within the scope of training and authorization.",
+      "Suggested qualification: Relevant technical training or experience may be beneficial; confirm mandatory requirements with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Basic equipment operation and inspection.",
+      "Relevant skill: Fault identification and troubleshooting.",
+      "Relevant skill: Use of tools relevant to the role.",
+      "Relevant skill: Technical documentation.",
+      "Relevant skill: Safety awareness."
+    ],
     "work_authorization": {
       "work_permit": true,
       "s_pass": null,
@@ -339,9 +459,24 @@
     },
     "description": "Carries out enforcement-related duties and helps ensure rules and procedures are followed.",
     "full_description": "The Enforcement Officer performs duties intended to support compliance with applicable rules, regulations, or site procedures. Depending on the assignment, work may include monitoring designated areas, observing and reporting potential breaches, documenting incidents, and communicating with members of the public or relevant teams. The employer should confirm the authority, work environment, training, and specific enforcement scope.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Monitor assigned premises or areas and observe compliance with site rules.",
+      "Typical duty: Respond to routine incidents and report concerns through the proper channels.",
+      "Typical duty: Record observations and complete incident or activity reports.",
+      "Typical duty: Communicate professionally with members of the public and colleagues."
+    ],
+    "qualifications": [
+      "Suggested qualification: Follow site procedures and instructions responsibly.",
+      "Suggested qualification: Remain alert and communicate calmly in public-facing situations.",
+      "Suggested qualification: Any required security or enforcement licence must be confirmed with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Observation and situational awareness.",
+      "Relevant skill: Incident reporting.",
+      "Relevant skill: Verbal communication.",
+      "Relevant skill: Conflict de-escalation.",
+      "Relevant skill: Procedure compliance."
+    ],
     "work_authorization": {
       "work_permit": true,
       "s_pass": null,
@@ -378,9 +513,24 @@
     },
     "description": "Provides administrative and human resources support, including records and routine coordination.",
     "full_description": "The Admin / HR Assistant supports office administration and human resources processes. Tasks may include maintaining employee and office records, organizing documents, assisting with recruitment or onboarding administration, coordinating schedules, and responding to routine enquiries. The precise systems used, confidentiality requirements, and HR responsibilities should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Prepare, check, and maintain administrative records and documents.",
+      "Typical duty: Enter and update information in internal systems or spreadsheets.",
+      "Typical duty: Coordinate appointments, enquiries, and routine communications.",
+      "Typical duty: Organize files and support day-to-day office operations."
+    ],
+    "qualifications": [
+      "Suggested qualification: Have basic computer and document-handling ability.",
+      "Suggested qualification: Handle confidential information carefully.",
+      "Suggested qualification: Administrative experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Data entry and document management.",
+      "Relevant skill: Microsoft Office or spreadsheet use.",
+      "Relevant skill: Written and verbal communication.",
+      "Relevant skill: Organization and time management.",
+      "Relevant skill: Attention to detail."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -417,9 +567,24 @@
     },
     "description": "Supports workplace safety and health coordination and the administration of safety procedures.",
     "full_description": "The WSH Coordinator assists with workplace safety and health activities. The role may involve coordinating safety documentation, supporting inspections and briefings, following up on corrective actions, and helping teams maintain compliance with workplace procedures. Required certifications, site experience, and statutory responsibilities must be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with workplace safety inspections and hazard identification.",
+      "Typical duty: Maintain safety records, checklists, and supporting documents.",
+      "Typical duty: Communicate safety observations and follow up on corrective actions.",
+      "Typical duty: Support safety briefings and implementation of site procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Understand or be willing to learn workplace safety procedures.",
+      "Suggested qualification: Be able to maintain accurate inspection and safety records.",
+      "Suggested qualification: Any mandatory WSH training or certification must be confirmed with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Hazard identification.",
+      "Relevant skill: Safety inspection and reporting.",
+      "Relevant skill: Documentation and record keeping.",
+      "Relevant skill: Communication and coordination.",
+      "Relevant skill: Attention to detail."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -456,9 +621,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -495,9 +675,24 @@
     },
     "description": "Assists kitchen staff with food preparation and general kitchen tasks.",
     "full_description": "The Kitchen Helper supports daily kitchen operations by assisting with basic food preparation, organizing ingredients and utensils, keeping workstations clean, and helping the kitchen team as needed. Food-handling requirements, working hours, and the exact scope of preparation duties should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with food preparation and routine kitchen operations.",
+      "Typical duty: Keep utensils, equipment, and work areas clean.",
+      "Typical duty: Store ingredients and supplies appropriately.",
+      "Typical duty: Follow food hygiene and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Maintain cleanliness and follow food-handling instructions.",
+      "Suggested qualification: Work cooperatively in a busy kitchen environment.",
+      "Suggested qualification: Food-service experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Basic food preparation.",
+      "Relevant skill: Kitchen cleaning and sanitation.",
+      "Relevant skill: Food hygiene awareness.",
+      "Relevant skill: Teamwork.",
+      "Relevant skill: Time management."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -534,9 +729,24 @@
     },
     "description": "Supports food service and kitchen operations, including preparation and customer-facing tasks as assigned.",
     "full_description": "The Service Crew / Kitchen Assistant helps maintain smooth food service operations. Depending on the workplace, duties may include preparing service areas, assisting with simple food preparation, serving customers, replenishing items, and cleaning work areas. The balance between front-of-house and kitchen duties should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with food preparation and routine kitchen operations.",
+      "Typical duty: Keep utensils, equipment, and work areas clean.",
+      "Typical duty: Store ingredients and supplies appropriately.",
+      "Typical duty: Follow food hygiene and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Maintain cleanliness and follow food-handling instructions.",
+      "Suggested qualification: Work cooperatively in a busy kitchen environment.",
+      "Suggested qualification: Food-service experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Basic food preparation.",
+      "Relevant skill: Kitchen cleaning and sanitation.",
+      "Relevant skill: Food hygiene awareness.",
+      "Relevant skill: Teamwork.",
+      "Relevant skill: Time management."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -573,9 +783,24 @@
     },
     "description": "Maintains kitchen cleanliness and supports washing and sanitation of kitchen items and work areas.",
     "full_description": "The Kitchen Steward helps maintain a clean and orderly kitchen environment. Typical tasks may include washing cookware and utensils, cleaning kitchen surfaces, handling waste appropriately, and supporting basic sanitation routines. Equipment, hygiene standards, and shift arrangements should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with food preparation and routine kitchen operations.",
+      "Typical duty: Keep utensils, equipment, and work areas clean.",
+      "Typical duty: Store ingredients and supplies appropriately.",
+      "Typical duty: Follow food hygiene and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Maintain cleanliness and follow food-handling instructions.",
+      "Suggested qualification: Work cooperatively in a busy kitchen environment.",
+      "Suggested qualification: Food-service experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Basic food preparation.",
+      "Relevant skill: Kitchen cleaning and sanitation.",
+      "Relevant skill: Food hygiene awareness.",
+      "Relevant skill: Teamwork.",
+      "Relevant skill: Time management."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -612,9 +837,24 @@
     },
     "description": "Assists kitchen staff with food preparation and general kitchen tasks.",
     "full_description": "The Kitchen Helper supports daily kitchen operations by assisting with basic food preparation, organizing ingredients and utensils, keeping workstations clean, and helping the kitchen team as needed. Food-handling requirements, working hours, and the exact scope of preparation duties should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with food preparation and routine kitchen operations.",
+      "Typical duty: Keep utensils, equipment, and work areas clean.",
+      "Typical duty: Store ingredients and supplies appropriately.",
+      "Typical duty: Follow food hygiene and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Maintain cleanliness and follow food-handling instructions.",
+      "Suggested qualification: Work cooperatively in a busy kitchen environment.",
+      "Suggested qualification: Food-service experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Basic food preparation.",
+      "Relevant skill: Kitchen cleaning and sanitation.",
+      "Relevant skill: Food hygiene awareness.",
+      "Relevant skill: Teamwork.",
+      "Relevant skill: Time management."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -651,9 +891,24 @@
     },
     "description": "Assists production activities and supports the workflow of manufacturing operations.",
     "full_description": "The Production Assistant supports routine activities in a production environment. Work may include preparing materials, assisting with production processes, handling products, checking items, packing output, and keeping the work area organized. The specific products, machinery, physical requirements, and shift pattern should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with daily production activities and work instructions.",
+      "Typical duty: Prepare materials and keep the production area organized.",
+      "Typical duty: Check finished items and report defects or process issues.",
+      "Typical duty: Follow production, quality, and safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Follow standard operating procedures accurately.",
+      "Suggested qualification: Be able to work carefully in a production environment.",
+      "Suggested qualification: Manufacturing experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Production support.",
+      "Relevant skill: Basic quality checking.",
+      "Relevant skill: Following standard operating procedures.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -690,9 +945,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -729,9 +999,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -768,9 +1053,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -807,9 +1107,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -846,9 +1161,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -885,9 +1215,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -924,9 +1269,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -963,9 +1323,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1002,9 +1377,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1041,9 +1431,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1080,9 +1485,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1119,9 +1539,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1158,9 +1593,24 @@
     },
     "description": "Picks and packs items accurately for order preparation and dispatch.",
     "full_description": "The Warehouse Picker & Packer prepares goods for dispatch by locating items, checking order details, packing products, and organizing completed orders. The role may also involve labeling, stock handling, and maintaining an orderly packing area. Productivity expectations, handling requirements, and any scanning systems should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1197,9 +1647,24 @@
     },
     "description": "Supports warehouse activities, including stock handling, organization, and preparation of goods.",
     "full_description": "The Warehouse Assistant supports routine warehouse operations. Duties may include receiving and arranging goods, checking or counting stock, preparing items for dispatch, and maintaining a clean and organized work area. The exact responsibilities, equipment used, physical requirements, and working hours should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1236,9 +1701,24 @@
     },
     "description": "Supports warehouse inventory, stock handling, and store operations.",
     "full_description": "The Store Specialist (Warehouse) supports the control and movement of materials in a warehouse or store environment. Responsibilities may include receiving and issuing items, arranging stock, updating inventory records, and preparing materials for internal use or dispatch. The employer should confirm the inventory systems, material types, and any technical or safety requirements.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Receive, check, store, and organize incoming goods.",
+      "Typical duty: Pick, pack, label, and prepare orders for dispatch.",
+      "Typical duty: Update stock records and assist with inventory counts.",
+      "Typical duty: Keep storage areas clean and follow warehouse safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Able to perform routine warehouse tasks safely.",
+      "Suggested qualification: Able to follow work instructions and handle goods carefully.",
+      "Suggested qualification: Previous warehouse experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Stock handling and inventory organization.",
+      "Relevant skill: Picking, packing, and order preparation.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Teamwork and communication.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1275,9 +1755,24 @@
     },
     "description": "Assists production activities and supports the workflow of manufacturing operations.",
     "full_description": "The Production Assistant supports routine activities in a production environment. Work may include preparing materials, assisting with production processes, handling products, checking items, packing output, and keeping the work area organized. The specific products, machinery, physical requirements, and shift pattern should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Assist with daily production activities and work instructions.",
+      "Typical duty: Prepare materials and keep the production area organized.",
+      "Typical duty: Check finished items and report defects or process issues.",
+      "Typical duty: Follow production, quality, and safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Follow standard operating procedures accurately.",
+      "Suggested qualification: Be able to work carefully in a production environment.",
+      "Suggested qualification: Manufacturing experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Production support.",
+      "Relevant skill: Basic quality checking.",
+      "Relevant skill: Following standard operating procedures.",
+      "Relevant skill: Attention to detail.",
+      "Relevant skill: Workplace safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1314,9 +1809,24 @@
     },
     "description": "Delivers goods to assigned destinations and supports safe, timely delivery operations.",
     "full_description": "The Delivery Driver transports goods to assigned destinations and supports the delivery process. Duties may include checking delivery information, loading or unloading items as required, following planned routes, obtaining delivery acknowledgements, and maintaining vehicle condition. The required licence class, vehicle type, delivery area, and schedule should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1353,9 +1863,24 @@
     },
     "description": "Drives assigned vehicles and supports transportation or delivery operations in accordance with licence requirements.",
     "full_description": "The Class 3 / 4 Driver operates an assigned vehicle for transportation or delivery duties. Work may include checking the vehicle before use, following assigned routes, handling goods where required, completing delivery records, and observing road and workplace safety procedures. The exact licence class, vehicle category, experience, and job duties should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1392,9 +1917,24 @@
     },
     "description": "Operates a Class 3 vehicle for assigned driving and transport duties.",
     "full_description": "The Driver (Class 3) performs driving duties using a vehicle that requires the relevant Singapore Class 3 licence. Responsibilities may include vehicle checks, transporting goods or personnel as assigned, following routes and schedules, and completing related records. The employer should confirm the vehicle type, licence validity requirements, work schedule, and whether loading duties are included.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1431,9 +1971,24 @@
     },
     "description": "Operates a Class 4 vehicle for assigned transport and logistics activities.",
     "full_description": "The Class 4 Driver drives vehicles requiring a Singapore Class 4 licence and supports assigned transportation tasks. Duties may include pre-trip checks, safe vehicle operation, route coordination, and assisting with loading or unloading when required. The specific vehicle, licence conditions, experience, and operating schedule should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1470,9 +2025,24 @@
     },
     "description": "Drives a lorry for assigned goods transportation and delivery tasks.",
     "full_description": "The Lorry Driver transports goods using a lorry and follows assigned collection and delivery arrangements. Work may include checking the vehicle, securing loads, planning or following routes, coordinating with receiving parties, and completing delivery documentation. The required licence class, vehicle size, loading responsibilities, and working hours should be verified with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1509,9 +2079,24 @@
     },
     "description": "Supports parcel or goods delivery through assigned driving routes and delivery tasks.",
     "full_description": "The Class 3 Driver supports transportation and delivery operations by driving an eligible vehicle on assigned routes. Responsibilities may include collecting and delivering items, checking shipment details, maintaining delivery records, and following safe driving practices. The employer should confirm the vehicle type, route expectations, parcel-handling duties, and licence requirements.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1548,9 +2133,24 @@
     },
     "description": "Operates a Class 4 vehicle and carries out assigned transportation duties safely.",
     "full_description": "The Class 4 Driver is responsible for operating a vehicle that requires the relevant Class 4 driving licence. The work may involve vehicle inspections, transporting goods, following delivery or collection schedules, and coordinating with dispatch or site personnel. Confirm the vehicle category, licence and experience requirements, and exact duties with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1587,9 +2187,24 @@
     },
     "description": "Carries out delivery driving duties using a vehicle requiring a Class 3 licence.",
     "full_description": "The Class 3 Delivery Driver transports orders or goods to assigned destinations. Duties may include checking delivery lists, loading and unloading items when required, following routes, confirming deliveries, and maintaining vehicle readiness. The employer should confirm the vehicle type, delivery area, physical requirements, and licence conditions.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1626,9 +2241,24 @@
     },
     "description": "Drives a Class 4 vehicle for logistics and goods transportation assignments.",
     "full_description": "The Class 4 Driver supports logistics operations by driving an assigned Class 4 vehicle. Typical duties may include pre-trip checks, transporting goods between locations, following dispatch instructions, and completing relevant delivery records. The specific vehicle, route, loading duties, and required driving experience should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1665,9 +2295,24 @@
     },
     "description": "Combines warehouse support duties with driving tasks for collection or delivery as assigned.",
     "full_description": "The Warehouse Assistant cum Driver supports both warehouse operations and transportation activities. Work may include receiving and organizing stock, preparing goods for dispatch, loading or unloading items, and driving for assigned collections or deliveries. The employer should confirm the proportion of warehouse and driving work, required licence class, and vehicle type.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1704,9 +2349,24 @@
     },
     "description": "Monitors and supports process operations in a technical or production environment.",
     "full_description": "The Process Technician helps operate and monitor equipment or processes in a production or industrial setting. Tasks may include checking operating conditions, recording process information, identifying irregularities, and coordinating routine operational support. The specific process, technical qualifications, safety training, and shift requirements should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Operate, inspect, assemble, or maintain equipment relevant to the role.",
+      "Typical duty: Identify and report equipment faults or production issues.",
+      "Typical duty: Carry out routine checks and record completed work.",
+      "Typical duty: Follow technical instructions and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Have relevant technical knowledge or be willing to learn role-specific procedures.",
+      "Suggested qualification: Use tools and equipment only within the scope of training and authorization.",
+      "Suggested qualification: Relevant technical training or experience may be beneficial; confirm mandatory requirements with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Basic equipment operation and inspection.",
+      "Relevant skill: Fault identification and troubleshooting.",
+      "Relevant skill: Use of tools relevant to the role.",
+      "Relevant skill: Technical documentation.",
+      "Relevant skill: Safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1743,9 +2403,24 @@
     },
     "description": "Maintains and services equipment to support reliable and safe operations.",
     "full_description": "The Equipment Maintenance Technician supports the upkeep of machinery and equipment. Work may include routine inspections, preventive maintenance, troubleshooting, repairing or replacing components, and recording maintenance activities. The employer should confirm the equipment involved, technical skills, certification requirements, and whether shift or on-call work is expected.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Operate, inspect, assemble, or maintain equipment relevant to the role.",
+      "Typical duty: Identify and report equipment faults or production issues.",
+      "Typical duty: Carry out routine checks and record completed work.",
+      "Typical duty: Follow technical instructions and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Have relevant technical knowledge or be willing to learn role-specific procedures.",
+      "Suggested qualification: Use tools and equipment only within the scope of training and authorization.",
+      "Suggested qualification: Relevant technical training or experience may be beneficial; confirm mandatory requirements with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Basic equipment operation and inspection.",
+      "Relevant skill: Fault identification and troubleshooting.",
+      "Relevant skill: Use of tools relevant to the role.",
+      "Relevant skill: Technical documentation.",
+      "Relevant skill: Safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1782,9 +2457,24 @@
     },
     "description": "Performs assembly tasks and helps ensure components are fitted according to work instructions.",
     "full_description": "The Assembly Technician supports the assembly of products, parts, or equipment by following work instructions and using appropriate tools. Responsibilities may include fitting components, checking assembly quality, identifying defects, and maintaining an organized workstation. The product type, tools, technical experience, and quality standards should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Operate, inspect, assemble, or maintain equipment relevant to the role.",
+      "Typical duty: Identify and report equipment faults or production issues.",
+      "Typical duty: Carry out routine checks and record completed work.",
+      "Typical duty: Follow technical instructions and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Have relevant technical knowledge or be willing to learn role-specific procedures.",
+      "Suggested qualification: Use tools and equipment only within the scope of training and authorization.",
+      "Suggested qualification: Relevant technical training or experience may be beneficial; confirm mandatory requirements with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Basic equipment operation and inspection.",
+      "Relevant skill: Fault identification and troubleshooting.",
+      "Relevant skill: Use of tools relevant to the role.",
+      "Relevant skill: Technical documentation.",
+      "Relevant skill: Safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1821,9 +2511,24 @@
     },
     "description": "Carries out assigned driving and transportation duties for an industrial services operation.",
     "full_description": "The Driver supports transportation needs associated with the employer's operations. Duties may include driving an assigned vehicle, completing vehicle checks, transporting materials or personnel as instructed, and following site and road safety procedures. The employer should confirm the vehicle category, licence class, destinations, and any site-specific training.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Carry out assigned deliveries or transport movements safely and on schedule.",
+      "Typical duty: Check vehicle condition and report defects before or after use.",
+      "Typical duty: Follow assigned routes, traffic rules, and delivery instructions.",
+      "Typical duty: Maintain required trip, delivery, or vehicle records."
+    ],
+    "qualifications": [
+      "Suggested qualification: Hold the Singapore driving licence class specified for the role; confirm the exact requirement with the employer.",
+      "Suggested qualification: Be familiar with safe driving practices and vehicle checks.",
+      "Suggested qualification: Relevant driving or delivery experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Safe and defensive driving.",
+      "Relevant skill: Route planning and navigation.",
+      "Relevant skill: Vehicle inspection.",
+      "Relevant skill: Time management.",
+      "Relevant skill: Delivery documentation and communication."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1860,9 +2565,24 @@
     },
     "description": "Moves or repositions containers within an assigned logistics or port facility.",
     "full_description": "The Container Shifter supports container movement within a logistics or port environment. Depending on the equipment and assignment, work may involve operating designated machinery, positioning containers, following movement instructions, and observing strict site safety procedures. The employer must confirm the equipment used, required licence or certification, and relevant operating experience.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Support the safe movement or positioning of containers and port-related equipment.",
+      "Typical duty: Follow assigned movement instructions and site traffic procedures.",
+      "Typical duty: Conduct routine equipment checks and report defects.",
+      "Typical duty: Coordinate movements with relevant operations personnel."
+    ],
+    "qualifications": [
+      "Suggested qualification: Follow port-site safety rules and operational instructions.",
+      "Suggested qualification: Any required equipment authorization or driving licence must be confirmed with the employer.",
+      "Suggested qualification: Relevant port, logistics, or equipment-operation experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Equipment and vehicle safety awareness.",
+      "Relevant skill: Following movement instructions.",
+      "Relevant skill: Operational communication.",
+      "Relevant skill: Basic equipment inspection.",
+      "Relevant skill: Situational awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1899,9 +2619,24 @@
     },
     "description": "Inspects, diagnoses, services, and repairs vehicles or automotive components.",
     "full_description": "The Automotive Technician performs maintenance and repair work on vehicles. Tasks may include inspecting vehicle systems, diagnosing faults, servicing components, carrying out repairs, and checking vehicle performance after work is completed. The vehicle makes, diagnostic tools, technical qualifications, and required experience should be confirmed with the employer.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Operate, inspect, assemble, or maintain equipment relevant to the role.",
+      "Typical duty: Identify and report equipment faults or production issues.",
+      "Typical duty: Carry out routine checks and record completed work.",
+      "Typical duty: Follow technical instructions and workplace safety procedures."
+    ],
+    "qualifications": [
+      "Suggested qualification: Have relevant technical knowledge or be willing to learn role-specific procedures.",
+      "Suggested qualification: Use tools and equipment only within the scope of training and authorization.",
+      "Suggested qualification: Relevant technical training or experience may be beneficial; confirm mandatory requirements with the employer."
+    ],
+    "skills": [
+      "Relevant skill: Basic equipment operation and inspection.",
+      "Relevant skill: Fault identification and troubleshooting.",
+      "Relevant skill: Use of tools relevant to the role.",
+      "Relevant skill: Technical documentation.",
+      "Relevant skill: Safety awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
@@ -1938,9 +2673,24 @@
     },
     "description": "Operates a prime mover for container or port-related transportation assignments.",
     "full_description": "The PSA Prime Mover Driver operates a prime mover for assigned transportation activities in a port or logistics environment. Work may include moving trailers or containers between designated areas, following dispatch instructions, conducting vehicle checks, and complying with site traffic and safety rules. The employer should confirm licence requirements, relevant experience, shift arrangements, and any port access or training conditions.",
-    "responsibilities": [],
-    "qualifications": [],
-    "skills": [],
+    "responsibilities": [
+      "Typical duty: Support the safe movement or positioning of containers and port-related equipment.",
+      "Typical duty: Follow assigned movement instructions and site traffic procedures.",
+      "Typical duty: Conduct routine equipment checks and report defects.",
+      "Typical duty: Coordinate movements with relevant operations personnel."
+    ],
+    "qualifications": [
+      "Suggested qualification: Follow port-site safety rules and operational instructions.",
+      "Suggested qualification: Any required equipment authorization or driving licence must be confirmed with the employer.",
+      "Suggested qualification: Relevant port, logistics, or equipment-operation experience may be beneficial; confirm whether it is required."
+    ],
+    "skills": [
+      "Relevant skill: Equipment and vehicle safety awareness.",
+      "Relevant skill: Following movement instructions.",
+      "Relevant skill: Operational communication.",
+      "Relevant skill: Basic equipment inspection.",
+      "Relevant skill: Situational awareness."
+    ],
     "work_authorization": {
       "work_permit": null,
       "s_pass": null,
