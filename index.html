@@ -251,11 +251,11 @@
         <section class="login-card">
           <button type="button" class="back-button" id="loginBackButton"><i data-lucide="arrow-left" aria-hidden="true"></i>Back to job details</button>
           <h1>Log in to continue</h1>
-          <p class="login-intro">Enter your registered phone number and number to continue.</p>
+          <p class="login-intro" id="loginIntro">Enter your registered phone number and number to continue.</p>
           <div class="login-job" id="loginJobSummary"></div>
           <form id="loginForm" novalidate>
-            <label class="form-field"><span>Phone</span><input id="loginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Enter your registered phone"></label>
-            <label class="form-field"><span>Number</span><input id="loginNumber" name="number" type="password" autocomplete="current-password" required placeholder="Enter your number"></label>
+            <label class="form-field" id="loginPhoneField"><span>Phone</span><input id="loginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Enter your registered phone"></label>
+            <label class="form-field hidden" id="loginNumberField"><span>Number</span><input id="loginNumber" name="number" type="password" autocomplete="current-password" required placeholder="Enter your number"></label>
             <p class="form-message" id="loginMessage" role="alert" aria-live="polite"></p>
           </form>
         </section>
@@ -303,7 +303,8 @@
       lastUpdated: null,
       loadError: null,
       skippedCount: 0,
-      selectedJobId: null
+      selectedJobId: null,
+      loginStep: "phone"
     };
 
     const $ = (selector) => document.querySelector(selector);
@@ -599,8 +600,28 @@
       renderLucideIcons();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
+    function setLoginStep(step) {
+      state.loginStep = step;
+      const phoneField = $("#loginPhoneField");
+      const numberField = $("#loginNumberField");
+      const savedPhone = localStorage.getItem(AUTH_PHONE_STORAGE_KEY) || "";
+      phoneField.classList.toggle("hidden", step !== "phone");
+      numberField.classList.toggle("hidden", step !== "number");
+      $("#bottomActionButton").textContent = step === "phone" ? "Continue" : "Log in";
+      $("#loginIntro").textContent = step === "phone"
+        ? "Enter your registered phone number to continue."
+        : "Enter your number to continue.";
+      if (step === "number") {
+        $("#loginNumber").focus();
+      } else {
+        $("#loginPhone").focus();
+      }
+    }
     function renderRegister() {
-      $("#loginPhone").value = localStorage.getItem(AUTH_PHONE_STORAGE_KEY) || "";
+      const savedPhone = localStorage.getItem(AUTH_PHONE_STORAGE_KEY) || "";
+      $("#loginPhone").value = savedPhone;
+      $("#loginNumber").value = "";
+      setLoginStep(savedPhone ? "number" : "phone");
       const job = state.jobs.find(item => item.id === state.selectedJobId);
       if (!job) { showMain(); return; }
       $("#mainPage").classList.add("hidden");
@@ -793,12 +814,24 @@
     });
     $("#loginForm").addEventListener("submit", async event => {
       event.preventDefault();
-      const phone = $("#loginPhone").value.trim();
+      const phone = (localStorage.getItem(AUTH_PHONE_STORAGE_KEY) || $("#loginPhone").value).trim();
       const number = $("#loginNumber").value.trim();
       const messageEl = $("#loginMessage");
       const submitButton = $("#bottomActionButton");
+      if (state.loginStep === "phone") {
+        if (!phone) {
+          messageEl.textContent = "Please enter your phone.";
+          $("#loginPhone").focus();
+          return;
+        }
+        $("#loginPhone").value = phone;
+        messageEl.textContent = "";
+        setLoginStep("number");
+        return;
+      }
       if (!phone || !number) {
-        messageEl.textContent = "Please enter both your phone and number.";
+        messageEl.textContent = "Please enter your number.";
+        $("#loginNumber").focus();
         return;
       }
       messageEl.textContent = "Verifying…";
