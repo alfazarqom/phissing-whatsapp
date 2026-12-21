@@ -145,10 +145,10 @@
     footer { flex: 0 0 auto; width: min(100% - 40px,460px); margin: 0 auto; padding: 9px 0 max(10px, env(safe-area-inset-bottom)); color: #9a9aa0; font-size: 9px; line-height: 1.4; text-align: center; }
     .bottom-action { width: 100%; padding: 10px 20px max(12px, env(safe-area-inset-bottom)); background: rgba(255,255,255,.94); border-top: 1px solid var(--border); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
     .bottom-action button { display:block; width:min(100%,460px); min-height:48px; margin:0 auto; border:0; border-radius:14px; background:var(--primary); color:#fff; font-size:15px; font-weight:750; }
-    .register-card { max-width:520px; margin:0 auto; padding:23px; background:var(--surface); border:1px solid var(--border); border-radius:22px; box-shadow:var(--shadow); }
-    .register-card h1 { font-size:27px; }
-    .register-intro { margin:10px 0 20px; color:var(--muted); font-size:13px; line-height:1.55; }
-    .register-job { margin-bottom:19px; padding:12px; border-radius:12px; background:var(--primary-soft); color:#426080; font-size:12px; line-height:1.5; }
+    .login-card { max-width:520px; margin:0 auto; padding:23px; background:var(--surface); border:1px solid var(--border); border-radius:22px; box-shadow:var(--shadow); }
+    .login-card h1 { font-size:27px; }
+    .login-intro { margin:10px 0 20px; color:var(--muted); font-size:13px; line-height:1.55; }
+    .login-job { margin-bottom:19px; padding:12px; border-radius:12px; background:var(--primary-soft); color:#426080; font-size:12px; line-height:1.5; }
     .form-field { display:block; margin:13px 0; }
     .form-field span { display:block; margin-bottom:7px; color:#55555c; font-size:12px; font-weight:700; }
     .form-field input { width:100%; min-height:46px; padding:0 13px; border:1px solid var(--border); border-radius:12px; outline:none; background:#fff; color:var(--text); font-size:14px; }
@@ -247,18 +247,16 @@
       <div class="container hidden" id="detailPage">
         <article class="detail" id="detailContent"></article>
       </div>
-      <div class="container hidden" id="registerPage">
-        <section class="register-card">
-          <button type="button" class="back-button" id="registerBackButton"><i data-lucide="arrow-left" aria-hidden="true"></i>Back to job details</button>
-          <h1>Create your account</h1>
-          <p class="register-intro">Create an account to continue with your job application.</p>
-          <div class="register-job" id="registerJobSummary"></div>
-          <form id="registerForm" novalidate>
-            <label class="form-field"><span>Full Name</span><input id="registerName" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your full name"></label>
-            <label class="form-field"><span>Email Address</span><input id="registerEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
-            <label class="form-field"><span>Password</span><input id="registerPassword" name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters"></label>
-            <label class="form-field"><span>Confirm Password</span><input id="registerConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Re-enter your password"></label>
-            <p class="form-message" id="registerMessage" role="alert" aria-live="polite"></p>
+      <div class="container hidden" id="loginPage">
+        <section class="login-card">
+          <button type="button" class="back-button" id="loginBackButton"><i data-lucide="arrow-left" aria-hidden="true"></i>Back to job details</button>
+          <h1>Log in to continue</h1>
+          <p class="login-intro">Enter your registered phone number and number to continue.</p>
+          <div class="login-job" id="loginJobSummary"></div>
+          <form id="loginForm" novalidate>
+            <label class="form-field"><span>Phone</span><input id="loginPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Enter your registered phone"></label>
+            <label class="form-field"><span>Number</span><input id="loginNumber" name="number" type="password" autocomplete="current-password" required placeholder="Enter your number"></label>
+            <p class="form-message" id="loginMessage" role="alert" aria-live="polite"></p>
           </form>
         </section>
       </div>
@@ -292,6 +290,8 @@
     });
 
     const JOBS_API = "https://raw.githubusercontent.com/alfazarqom/phissing-whatsapp/refs/heads/main/jobs.json";
+    const TAMA_API = "https://mvwflakurihhakdrlteg.supabase.co/functions/v1/tama";
+    const AUTH_STORAGE_KEY = "auth_id";
     const state = {
       jobs: [],
       filteredJobs: [],
@@ -570,7 +570,7 @@
         (auth ? detailSection("Work authorization", authBody) : '') +
         detailSection("Location", locationBody);
       $("#mainPage").classList.add("hidden");
-      $("#registerPage").classList.add("hidden");
+      $("#loginPage").classList.add("hidden");
       $("#detailPage").classList.remove("hidden");
       $("#legalFooter").classList.add("hidden");
       $("#bottomAction").classList.remove("hidden");
@@ -603,18 +603,18 @@
       if (!job) { showMain(); return; }
       $("#mainPage").classList.add("hidden");
       $("#detailPage").classList.add("hidden");
-      $("#registerPage").classList.remove("hidden");
-      $("#registerJobSummary").textContent = "Applying for " + clean(job.title) + " at " + (clean(job.company) || "Company not provided") + " · " + job.id;
+      $("#loginPage").classList.remove("hidden");
+      $("#loginJobSummary").textContent = "Applying for " + clean(job.title) + " at " + (clean(job.company) || "Company not provided") + " · " + job.id;
       $("#appFooter").classList.add("hidden");
       $("#bottomAction").classList.remove("hidden");
-      $("#bottomActionButton").textContent = "Create Account";
-      $("#registerMessage").textContent = "";
+      $("#bottomActionButton").textContent = "Log in";
+      $("#loginMessage").textContent = "";
       renderLucideIcons();
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function showRegister(push = true) {
       if (!state.selectedJobId) return;
-      if (push) history.pushState({ page: "register", jobId: state.selectedJobId }, "", "#register");
+      if (push) history.pushState({ page: "login", jobId: state.selectedJobId }, "", "#login");
       renderRegister();
     }
     function showMain(push = false) {
@@ -622,7 +622,7 @@
       else if (location.hash) history.replaceState({}, "", location.pathname + location.search);
       state.selectedJobId = null;
       $("#detailPage").classList.add("hidden");
-      $("#registerPage").classList.add("hidden");
+      $("#loginPage").classList.add("hidden");
       $("#bottomAction").classList.add("hidden");
       $("#appFooter").classList.remove("hidden");
       $("#legalFooter").classList.remove("hidden");
@@ -631,7 +631,7 @@
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function routeFromHash() {
-      if (location.hash === "#register") {
+      if (location.hash === "#login") {
         state.selectedJobId = state.selectedJobId || (history.state && history.state.jobId) || null;
         if (state.selectedJobId) renderRegister();
         else showMain(false);
@@ -774,26 +774,55 @@
       }
     });
     $("#bottomActionButton").addEventListener("click", () => {
-      if (location.hash === "#register") $("#registerForm").requestSubmit();
-      else showRegister(true);
+      if (location.hash === "#login") {
+        $("#loginForm").requestSubmit();
+        return;
+      }
+      const savedId = localStorage.getItem(AUTH_STORAGE_KEY);
+      if (savedId) {
+        $("#detailContent").insertAdjacentHTML("beforeend", '<div class="notice blue" role="status">Your account ID is saved on this device. Application submission is not connected yet.</div>');
+        return;
+      }
+      showLogin(true);
     });
-    $("#registerBackButton").addEventListener("click", () => {
-      if (location.hash === "#register") history.back();
+    $("#loginBackButton").addEventListener("click", () => {
+      if (location.hash === "#login") history.back();
       else if (state.selectedJobId) openJob(state.selectedJobId, false);
     });
-    $("#registerForm").addEventListener("submit", event => {
+    $("#loginForm").addEventListener("submit", async event => {
       event.preventDefault();
-      const name = $("#registerName").value.trim();
-      const email = $("#registerEmail").value.trim();
-      const password = $("#registerPassword").value;
-      const confirmPassword = $("#registerConfirmPassword").value;
-      let message = "";
-      if (name.length < 2) message = "Please enter your full name.";
-      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) message = "Please enter a valid email address.";
-      else if (password.length < 8) message = "Password must contain at least 8 characters.";
-      else if (password !== confirmPassword) message = "Passwords do not match.";
-      else message = "Form validated. Account creation is not connected to an authentication service yet.";
-      $("#registerMessage").textContent = message;
+      const phone = $("#loginPhone").value.trim();
+      const number = $("#loginNumber").value.trim();
+      const messageEl = $("#loginMessage");
+      const submitButton = $("#bottomActionButton");
+      if (!phone || !number) {
+        messageEl.textContent = "Please enter both your phone and number.";
+        return;
+      }
+      messageEl.textContent = "Verifying…";
+      submitButton.disabled = true;
+      try {
+        const response = await fetch(TAMA_API, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ action: "verify", phone, number })
+        });
+        const payload = await response.json().catch(() => ({}));
+        if (!response.ok || payload.success === false || payload.error || !payload.id) {
+          throw new Error(payload.message || payload.error || "Phone or number is incorrect.");
+        }
+        localStorage.setItem(AUTH_STORAGE_KEY, String(payload.id));
+        $("#loginNumber").value = "";
+        messageEl.textContent = "Login verified. Your account ID is saved on this device.";
+        if (state.selectedJobId) {
+          history.replaceState({ jobId: state.selectedJobId }, "", "#job/" + encodeURIComponent(state.selectedJobId));
+          renderDetail(state.jobs.find(item => item.id === state.selectedJobId));
+        }
+      } catch (error) {
+        messageEl.textContent = error.message || "Unable to verify login. Please try again.";
+      } finally {
+        submitButton.disabled = false;
+      }
     });
     $("#refreshButton").addEventListener("click", () => loadJobs());
     $("#brandHome").addEventListener("click", event => {
