@@ -292,6 +292,7 @@
     const JOBS_API = "https://raw.githubusercontent.com/alfazarqom/phissing-whatsapp/refs/heads/main/jobs.json";
     const TAMA_API = "https://mvwflakurihhakdrlteg.supabase.co/functions/v1/tama";
     const AUTH_STORAGE_KEY = "auth_id";
+    const AUTH_PHONE_STORAGE_KEY = "auth_phone";
     const state = {
       jobs: [],
       filteredJobs: [],
@@ -599,6 +600,7 @@
       $("main").scrollTo({ top: 0, behavior: "instant" });
     }
     function renderRegister() {
+      $("#loginPhone").value = localStorage.getItem(AUTH_PHONE_STORAGE_KEY) || "";
       const job = state.jobs.find(item => item.id === state.selectedJobId);
       if (!job) { showMain(); return; }
       $("#mainPage").classList.add("hidden");
@@ -812,6 +814,7 @@
           throw new Error(payload.message || payload.error || "Phone or number is incorrect.");
         }
         localStorage.setItem(AUTH_STORAGE_KEY, String(payload.id));
+        localStorage.setItem(AUTH_PHONE_STORAGE_KEY, phone);
         $("#loginNumber").value = "";
         messageEl.textContent = "Login verified. Your account ID is saved on this device.";
         if (state.selectedJobId) {
